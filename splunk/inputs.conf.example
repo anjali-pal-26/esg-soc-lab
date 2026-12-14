@@ -1,0 +1,30 @@
+# Optional alternative to load_data.ps1: continuous file monitoring.
+# Copy to C:\Program Files\Splunk\etc\apps\esg_soc_app\local\inputs.conf, fix the paths, restart Splunk.
+# In a real deployment a Universal Forwarder on each server would use the same stanzas
+# against the live logs (Security event log, /var/log/auth.log, Apache access log, firewall syslog).
+
+[monitor://C:\esg-soc-lab\data\logs\windows_security.json]
+index = esg
+sourcetype = esg:winsec
+host = FS-ESG01-and-workstations
+crcSalt = <SOURCE>
+
+[monitor://C:\esg-soc-lab\data\logs\linux_auth.log]
+index = esg
+sourcetype = esg:linux_auth
+host = linux-servers
+
+[monitor://C:\esg-soc-lab\data\logs\web_access.log]
+index = esg
+sourcetype = esg:web
+host = esg-web01
+
+[monitor://C:\esg-soc-lab\data\logs\firewall.log]
+index = esg
+sourcetype = esg:firewall
+host = fw-edge01
+
+# Response-action log written by response/auto_respond.py
+[monitor://C:\esg-soc-lab\output\response_actions.jsonl]
+index = esg_alerts
+sourcetype = esg:response

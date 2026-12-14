@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+Thumbs.db
+output/response_actions.jsonl
+~$*.docx

@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 860" width="1440" height="860" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#444"/>
+    </marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#dc3c3d"/>
+    </marker>
+    <style>
+      .t{font-size:13px;fill:#191919}.s{font-size:11px;fill:#555}.h{font-size:15px;font-weight:700;fill:#191919}
+      .zone{fill:#f6f8fb;stroke:#b8c4d6;stroke-width:1.2;rx:10}
+      .box{fill:#fff;stroke:#7a8ba6;stroke-width:1.2;rx:7}
+      .spl{fill:#eef7f0;stroke:#3c8a55;stroke-width:1.4;rx:7}
+      .bad{fill:#fdeeee;stroke:#dc3c3d;stroke-width:1.4;rx:7}
+      .resp{fill:#fff6ec;stroke:#e08a2e;stroke-width:1.4;rx:7}
+      .ln{stroke:#444;stroke-width:1.4;fill:none}
+      .lnd{stroke:#444;stroke-width:1.2;fill:none;stroke-dasharray:5 4}
+      .atk{stroke:#dc3c3d;stroke-width:1.8;fill:none;stroke-dasharray:6 4}
+    </style>
+  </defs>
+  <rect width="1440" height="860" fill="#ffffff"/>
+  <text x="24" y="34" font-size="22" font-weight="700" fill="#191919">ESG Sustainability SOC Lab - architecture</text>
+  <text x="24" y="56" class="s">Sahyadri Components Pvt Ltd (fictional, Mumbai) - simulated environment (left), SIEM pipeline (centre), analysis and response (right)</text>
+
+  <!-- ===================== ENVIRONMENT ===================== -->
+  <rect x="20" y="74" width="520" height="770" class="zone"/>
+  <text x="36" y="98" class="h">1. Monitored environment (simulated logs)</text>
+
+  <!-- Internet -->
+  <rect x="40" y="114" width="230" height="88" class="bad"/>
+  <text x="54" y="136" class="t" font-weight="700">Internet / attacker</text>
+  <text x="54" y="155" class="s">203.0.113.66 (NL) scan, brute force, VPN</text>
+  <text x="54" y="171" class="s">198.51.100.23 (NL) tool server + exfil</text>
+  <text x="54" y="187" class="s">Legit: home users, auditor, travel (SG)</text>
+
+  <rect x="290" y="114" width="230" height="88" class="box"/>
+  <text x="304" y="136" class="t" font-weight="700">fw-edge01 firewall + SSL-VPN</text>
+  <text x="304" y="155" class="s">zones WAN / DMZ / SERVERS / OT / USERS</text>
+  <text x="304" y="171" class="s">VPN pool 10.10.99.0/24</text>
+  <text x="304" y="187" class="s" fill="#1F6F43">log: firewall.log (traffic + vpn)</text>
+  <path d="M270,158 L290,158" class="ln" marker-end="url(#a)"/>
+
+  <!-- DMZ -->
+  <rect x="40" y="226" width="480" height="92" class="box"/>
+  <text x="54" y="248" class="t" font-weight="700">DMZ - esg-web01 (Ubuntu, Apache) 10.10.20.15</text>
+  <text x="54" y="267" class="s">ESG disclosure portal: BRSR drafts, Scope 3, TCFD, supplier scores, energy summaries</text>
+  <text x="54" y="284" class="s" fill="#1F6F43">logs: web_access.log (Apache combined), linux_auth.log</text>
+  <text x="54" y="302" class="s">Attack S1-S3: scan, password guessing, bulk download (209 MB)</text>
+
+  <!-- Servers -->
+  <rect x="40" y="340" width="480" height="128" class="box"/>
+  <text x="54" y="362" class="t" font-weight="700">SERVERS 10.10.10.0/24 (Windows)</text>
+  <text x="54" y="381" class="s">FS-ESG01 10.10.10.21 - ESG file server   DC01 10.10.10.5 - domain controller</text>
+  <text x="54" y="398" class="s">BKP-SRV01 10.10.10.30 - backup (allow-listed)</text>
+  <text x="54" y="415" class="s" fill="#1F6F43">log: windows_security.json (Security + PowerShell/Operational)</text>
+  <text x="54" y="432" class="s">4624/4625/4634/4672/4688/4720/4728/4732/4768/4769/1102, 4104</text>
+  <text x="54" y="452" class="s">Attack S5-S7, S11: RDP guessing, PowerShell cradle, rogue admin, log cleared</text>
+
+  <!-- OT -->
+  <rect x="40" y="490" width="480" height="104" class="box"/>
+  <text x="54" y="512" class="t" font-weight="700">OT 10.10.30.0/24 - smart-meter network</text>
+  <text x="54" y="531" class="s">meter-gw01 10.10.30.5 - smart-meter data gateway (Linux)</text>
+  <text x="54" y="548" class="s">head-end 10.10.30.10 - pulls meter data every 15 min (SSH key)</text>
+  <text x="54" y="565" class="s" fill="#1F6F43">log: linux_auth.log (sshd, sudo, cron)</text>
+  <text x="54" y="582" class="s">Attack S8-S10: SSH guessing, sudo tar of /var/lib/meterdata, 480 MB exfil</text>
+
+  <!-- Users -->
+  <rect x="40" y="616" width="480" height="84" class="box"/>
+  <text x="54" y="638" class="t" font-weight="700">USERS 10.10.40.0/24, PLANT 10.10.50.0/24</text>
+  <text x="54" y="657" class="s">10 sustainability analysts, IT admin, OT engineer, 25 plant staff</text>
+  <text x="54" y="674" class="s">Normal noise: typos, SCCM encoded PowerShell, Qualys scan,</text>
+  <text x="54" y="690" class="s">nightly backup export, cloud backup, new joiner, travel</text>
+
+  <rect x="40" y="722" width="480" height="104" class="box" stroke-dasharray="4 3"/>
+  <text x="54" y="744" class="t" font-weight="700">Dataset generator (lab substitute for live hosts)</text>
+  <text x="54" y="763" class="s">data/generator/generate_dataset.py - seed 1118, deterministic</text>
+  <text x="54" y="780" class="s">22,594 events, 2026-11-18 00:00-23:59 IST, 4 sources</text>
+  <text x="54" y="797" class="s">answer_key.json: 11 attack stages + MITRE + IOCs (scoring only)</text>
+  <text x="54" y="814" class="s">IPs outside 10/8 are RFC 5737 documentation ranges</text>
+
+  <!-- attack path -->
+  <path d="M155,202 C150,214 150,218 150,226" class="atk" marker-end="url(#r)"/>
+  <path d="M520,190 C532,200 532,330 520,360" class="atk" marker-end="url(#r)"/>
+  <path d="M470,468 L470,490" class="atk" marker-end="url(#r)"/>
+  <path d="M520,440 C556,440 556,130 520,130" class="atk" marker-end="url(#r)"/>
+  <text x="562" y="230" class="s" fill="#dc3c3d" transform="rotate(90 562 230)">exfil 480 MB</text>
+  <text x="300" y="212" class="s" fill="#dc3c3d">VPN + RDP to FS-ESG01</text>
+
+  <!-- ===================== SIEM ===================== -->
+  <rect x="580" y="74" width="420" height="770" class="zone"/>
+  <text x="596" y="98" class="h">2. SIEM - Splunk (Free / Enterprise trial)</text>
+
+  <rect x="600" y="114" width="380" height="74" class="spl"/>
+  <text x="614" y="136" class="t" font-weight="700">Ingestion</text>
+  <text x="614" y="155" class="s">Lab: splunk add oneshot (splunk/load_data.ps1)</text>
+  <text x="614" y="172" class="s">Prod: Universal Forwarder per host (inputs.conf.example)</text>
+
+  <rect x="600" y="206" width="380" height="92" class="spl"/>
+  <text x="614" y="228" class="t" font-weight="700">Index esg + parsing (esg_soc_app)</text>
+  <text x="614" y="247" class="s">props.conf: esg:winsec (JSON) - esg:linux_auth - esg:web</text>
+  <text x="614" y="264" class="s">esg:firewall (key=value) - timestamps +05:30</text>
+  <text x="614" y="281" class="s">field extractions: clientip, uri_path, src, sudo_user, command...</text>
+
+  <rect x="600" y="316" width="380" height="104" class="spl"/>
+  <text x="614" y="338" class="t" font-weight="700">Lookups (tuning data)</text>
+  <text x="614" y="357" class="s">allowlist_ips (CIDR) - geoip_lab (CIDR) - user_baseline</text>
+  <text x="614" y="374" class="s">travel_approvals - windows_admins - linux_admins</text>
+  <text x="614" y="391" class="s">privileged_groups - alert_triage (TP/FP verdicts)</text>
+  <text x="614" y="408" class="s">FP rate: 62.9% naive -> 7.1% tuned</text>
+
+  <rect x="600" y="438" width="380" height="186" class="spl"/>
+  <text x="614" y="460" class="t" font-weight="700">Detection macros (macros.conf) + saved searches</text>
+  <text x="614" y="480" class="s">R01 web brute force</text><text x="790" y="480" class="s">R07 suspicious PowerShell</text>
+  <text x="614" y="497" class="s">R02 web recon / scan</text><text x="790" y="497" class="s">R08 rogue account / admin group</text>
+  <text x="614" y="514" class="s">R03 bulk ESG download</text><text x="790" y="514" class="s">R09 Linux sudo abuse</text>
+  <text x="614" y="531" class="s">R04 RDP brute force</text><text x="790" y="531" class="s">R10 audit log cleared</text>
+  <text x="614" y="548" class="s">R05 SSH brute force</text><text x="790" y="548" class="s">R11 large outbound transfer</text>
+  <text x="614" y="565" class="s">R06 login from new country</text><text x="790" y="565" class="s">R12 kill-chain correlation</text>
+  <text x="614" y="587" class="s">"ESG - 00 All Detections (tuned)" = R01..R11 + R12</text>
+  <text x="614" y="604" class="s">"ESG - 99 ... (naive)" = untuned, for comparison</text>
+
+  <rect x="600" y="642" width="380" height="88" class="spl"/>
+  <text x="614" y="664" class="t" font-weight="700">ESG SOC dashboard (Simple XML)</text>
+  <text x="614" y="683" class="s">alert counts, severity, top sources/users, MITRE coverage,</text>
+  <text x="614" y="700" class="s">alerts over time, log volume, auth failures, alert queue</text>
+  <text x="614" y="717" class="s">one base search + post-process panels</text>
+
+  <rect x="600" y="748" width="380" height="78" class="box" stroke-dasharray="4 3"/>
+  <text x="614" y="770" class="t" font-weight="700">Offline engine (validation, no Splunk needed)</text>
+  <text x="614" y="789" class="s">detection/engine/soc_engine.py - same 12 rules in Python</text>
+  <text x="614" y="806" class="s">scores vs answer key, rebuilds timeline, HTML dashboard</text>
+
+  <path d="M540,774 L600,774" class="lnd" marker-end="url(#a)"/>
+  <path d="M540,150 L600,150" class="ln" marker-end="url(#a)"/>
+  <path d="M790,188 L790,206" class="ln" marker-end="url(#a)"/>
+  <path d="M790,298 L790,316" class="ln" marker-end="url(#a)"/>
+  <path d="M790,420 L790,438" class="ln" marker-end="url(#a)"/>
+  <path d="M790,624 L790,642" class="ln" marker-end="url(#a)"/>
+
+  <!-- ===================== RESPONSE ===================== -->
+  <rect x="1040" y="74" width="380" height="770" class="zone"/>
+  <text x="1056" y="98" class="h">3. Analyst workflow and response</text>
+
+  <rect x="1060" y="114" width="340" height="92" class="box"/>
+  <text x="1074" y="136" class="t" font-weight="700">Triage (L1 analyst)</text>
+  <text x="1074" y="155" class="s">verdict TP / FP into alert_triage.csv</text>
+  <text x="1074" y="172" class="s">14 alerts: 13 TP, 1 FP (unregistered travel)</text>
+  <text x="1074" y="189" class="s">escalate R12 kill-chain alert to IR</text>
+
+  <rect x="1060" y="224" width="340" height="110" class="box"/>
+  <text x="1074" y="246" class="t" font-weight="700">Investigation (docs/investigation_queries.md)</text>
+  <text x="1074" y="265" class="s">pivot on IOCs: 203.0.113.66, 10.10.99.23,</text>
+  <text x="1074" y="282" class="s">198.51.100.23, svc_backup2, 10.10.10.21</text>
+  <text x="1074" y="299" class="s">timeline accurate to the minute (11/11 stages)</text>
+  <text x="1074" y="316" class="s">MITRE ATT&amp;CK mapping + Navigator layer</text>
+
+  <rect x="1060" y="352" width="340" height="92" class="box"/>
+  <text x="1074" y="374" class="t" font-weight="700">Reporting</text>
+  <text x="1074" y="393" class="s">docs/incident_report.md (IR-2026-1118-01)</text>
+  <text x="1074" y="410" class="s">docs/playbook_credential_compromise.md</text>
+  <text x="1074" y="427" class="s">docs/evasion_analysis.md</text>
+
+  <rect x="1060" y="462" width="340" height="134" class="resp"/>
+  <text x="1074" y="484" class="t" font-weight="700">Automated response (stretch)</text>
+  <text x="1074" y="503" class="s">response/auto_respond.py  (dry-run by default)</text>
+  <text x="1074" y="520" class="s">block IP: New-NetFirewallRule / iptables</text>
+  <text x="1074" y="537" class="s">disable user: Disable-LocalUser|ADAccount / usermod -L</text>
+  <text x="1074" y="554" class="s">guardrails: no internal IPs, allow-list, protected</text>
+  <text x="1074" y="571" class="s">accounts, triaged FPs skipped, undo log</text>
+  <text x="1074" y="586" class="s" fill="#b5651d">targets: fw-edge01 rules, AD / local accounts</text>
+
+  <rect x="1060" y="608" width="340" height="80" class="resp"/>
+  <text x="1074" y="630" class="t" font-weight="700">Action log -> Splunk</text>
+  <text x="1074" y="649" class="s">output/response_actions.jsonl</text>
+  <text x="1074" y="666" class="s">index esg_alerts, sourcetype esg:response</text>
+
+  <path d="M980,680 C1020,680 1020,160 1060,160" class="ln" marker-end="url(#a)"/>
+  <path d="M1230,206 L1230,224" class="ln" marker-end="url(#a)"/>
+  <path d="M1230,334 L1230,352" class="ln" marker-end="url(#a)"/>
+  <path d="M1230,444 L1230,462" class="ln" marker-end="url(#a)"/>
+  <path d="M1230,596 L1230,608" class="ln" marker-end="url(#a)"/>
+
+  <!-- legend -->
+  <rect x="1060" y="712" width="340" height="114" class="box"/>
+  <text x="1074" y="734" class="t" font-weight="700">Legend</text>
+  <path d="M1076,754 L1116,754" class="ln" marker-end="url(#a)"/><text x="1126" y="758" class="s">log / data flow</text>
+  <path d="M1076,776 L1116,776" class="atk" marker-end="url(#r)"/><text x="1126" y="780" class="s">attack path (11 stages)</text>
+  <path d="M1076,798 L1116,798" class="lnd" marker-end="url(#a)"/><text x="1126" y="802" class="s">lab-only / response path</text>
+  <rect x="1270" y="746" width="18" height="12" class="spl"/><text x="1294" y="757" class="s">Splunk app</text>
+  <rect x="1270" y="768" width="18" height="12" class="resp"/><text x="1294" y="779" class="s">response</text>
+  <rect x="1270" y="790" width="18" height="12" class="bad"/><text x="1294" y="801" class="s">hostile</text>
+</svg>

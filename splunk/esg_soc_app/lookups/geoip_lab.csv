@@ -1,0 +1,8 @@
+cidr,country,city
+10.0.0.0/8,INTERNAL,Mumbai HQ
+192.0.2.14/32,IN,Mumbai
+192.0.2.61/32,IN,Thane
+192.0.2.140/32,IN,Pune
+198.51.100.77/32,SG,Singapore
+198.51.100.23/32,NL,Amsterdam
+203.0.113.66/32,NL,Amsterdam

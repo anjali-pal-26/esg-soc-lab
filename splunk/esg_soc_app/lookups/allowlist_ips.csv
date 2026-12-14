@@ -1,0 +1,5 @@
+cidr,reason,scope
+10.10.5.50/32,Authorised internal Qualys vulnerability scanner (change CHG-2291),web-recon
+10.10.10.30/32,Backup server BKP-SRV01 - nightly ESG portal export by svc_esgbackup,web-download
+192.0.2.200/32,Approved cloud backup provider (vendor contract VND-118),large-transfer
+192.0.2.150/32,Approved corporate SaaS storage,large-transfer

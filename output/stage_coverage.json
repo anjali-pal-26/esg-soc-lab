@@ -1,0 +1,79 @@
+[
+  {
+    "stage": "S1",
+    "name": "Reconnaissance - automated vulnerability scan of the ESG disclosure portal",
+    "start": "10:02:11",
+    "detected": true,
+    "by": "ESG-R02"
+  },
+  {
+    "stage": "S2",
+    "name": "Credential access - password guessing against the portal login, then login as rahul.mehta",
+    "start": "10:21:05",
+    "detected": true,
+    "by": "ESG-R01,ESG-R06"
+  },
+  {
+    "stage": "S3",
+    "name": "Collection - bulk download of ESG disclosure drafts through the portal",
+    "start": "10:31:20",
+    "detected": true,
+    "by": "ESG-R03"
+  },
+  {
+    "stage": "S4",
+    "name": "Initial access - SSL-VPN login with the stolen rahul.mehta password from a new country",
+    "start": "10:46:10",
+    "detected": true,
+    "by": "ESG-R06"
+  },
+  {
+    "stage": "S5",
+    "name": "Credential access + lateral movement - RDP password guessing on Administrator, then RDP as rahul.mehta to FS-ESG01",
+    "start": "10:47:02",
+    "detected": true,
+    "by": "ESG-R04"
+  },
+  {
+    "stage": "S6",
+    "name": "Execution - hidden encoded PowerShell download cradle pulls attacker tooling",
+    "start": "10:55:40",
+    "detected": true,
+    "by": "ESG-R07"
+  },
+  {
+    "stage": "S7",
+    "name": "Persistence / privilege escalation - local account svc_backup2 created and added to Administrators",
+    "start": "11:03:27",
+    "detected": true,
+    "by": "ESG-R08"
+  },
+  {
+    "stage": "S8",
+    "name": "Lateral movement - SSH password guessing from FS-ESG01 to meter-gw01, success as meteradmin",
+    "start": "11:12:04",
+    "detected": true,
+    "by": "ESG-R05"
+  },
+  {
+    "stage": "S9",
+    "name": "Privilege escalation + collection - sudo as root to archive smart-meter data",
+    "start": "11:17:10",
+    "detected": true,
+    "by": "ESG-R09"
+  },
+  {
+    "stage": "S10",
+    "name": "Exfiltration - meter archive pulled to FS-ESG01 (scp) and uploaded to attacker server over HTTPS",
+    "start": "11:22:14",
+    "detected": true,
+    "by": "ESG-R11"
+  },
+  {
+    "stage": "S11",
+    "name": "Defense evasion - Security event log cleared on FS-ESG01",
+    "start": "11:31:09",
+    "detected": true,
+    "by": "ESG-R10"
+  }
+]

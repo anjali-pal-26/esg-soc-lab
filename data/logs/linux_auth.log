@@ -1,0 +1,931 @@
+2026-11-18T00:00:01+05:30 esg-web01 CRON[16257]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T00:00:01+05:30 meter-gw01 CRON[15866]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T00:00:02+05:30 esg-web01 CRON[28998]: pam_unix(cron:session): session closed for user root
+2026-11-18T00:00:02+05:30 meter-gw01 CRON[8626]: pam_unix(cron:session): session closed for user root
+2026-11-18T00:00:09+05:30 meter-gw01 sshd[16423]: Accepted publickey for meteradmin from 10.10.30.10 port 40592 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T00:00:09+05:30 meter-gw01 sshd[15728]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T00:00:19+05:30 meter-gw01 sshd[22538]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T00:10:01+05:30 esg-web01 CRON[20961]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T00:10:01+05:30 meter-gw01 CRON[19873]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T00:10:02+05:30 esg-web01 CRON[11770]: pam_unix(cron:session): session closed for user root
+2026-11-18T00:10:02+05:30 meter-gw01 CRON[3818]: pam_unix(cron:session): session closed for user root
+2026-11-18T00:15:05+05:30 meter-gw01 sshd[20263]: Accepted publickey for meteradmin from 10.10.30.10 port 58083 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T00:15:05+05:30 meter-gw01 sshd[9095]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T00:15:27+05:30 meter-gw01 sshd[3194]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T00:20:01+05:30 esg-web01 CRON[20080]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T00:20:01+05:30 meter-gw01 CRON[19486]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T00:20:02+05:30 esg-web01 CRON[20504]: pam_unix(cron:session): session closed for user root
+2026-11-18T00:20:02+05:30 meter-gw01 CRON[26331]: pam_unix(cron:session): session closed for user root
+2026-11-18T00:30:01+05:30 esg-web01 CRON[13396]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T00:30:01+05:30 meter-gw01 CRON[23995]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T00:30:02+05:30 esg-web01 CRON[22207]: pam_unix(cron:session): session closed for user root
+2026-11-18T00:30:02+05:30 meter-gw01 CRON[23416]: pam_unix(cron:session): session closed for user root
+2026-11-18T00:30:09+05:30 meter-gw01 sshd[27685]: Accepted publickey for meteradmin from 10.10.30.10 port 56537 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T00:30:09+05:30 meter-gw01 sshd[15523]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T00:30:27+05:30 meter-gw01 sshd[28348]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T00:40:01+05:30 esg-web01 CRON[2097]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T00:40:01+05:30 meter-gw01 CRON[7240]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T00:40:02+05:30 esg-web01 CRON[25463]: pam_unix(cron:session): session closed for user root
+2026-11-18T00:40:02+05:30 meter-gw01 CRON[11950]: pam_unix(cron:session): session closed for user root
+2026-11-18T00:45:07+05:30 meter-gw01 sshd[7807]: Accepted publickey for meteradmin from 10.10.30.10 port 54862 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T00:45:07+05:30 meter-gw01 sshd[15671]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T00:45:22+05:30 meter-gw01 sshd[21256]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T00:50:01+05:30 esg-web01 CRON[22856]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T00:50:01+05:30 meter-gw01 CRON[18800]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T00:50:02+05:30 esg-web01 CRON[22000]: pam_unix(cron:session): session closed for user root
+2026-11-18T00:50:02+05:30 meter-gw01 CRON[2018]: pam_unix(cron:session): session closed for user root
+2026-11-18T01:00:01+05:30 esg-web01 CRON[1159]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T01:00:01+05:30 meter-gw01 CRON[26882]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T01:00:02+05:30 esg-web01 CRON[6546]: pam_unix(cron:session): session closed for user root
+2026-11-18T01:00:02+05:30 meter-gw01 CRON[14810]: pam_unix(cron:session): session closed for user root
+2026-11-18T01:00:09+05:30 meter-gw01 sshd[31737]: Accepted publickey for meteradmin from 10.10.30.10 port 40110 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T01:00:09+05:30 meter-gw01 sshd[11706]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T01:00:19+05:30 meter-gw01 sshd[28792]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T01:10:01+05:30 esg-web01 CRON[29709]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T01:10:01+05:30 meter-gw01 CRON[19922]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T01:10:02+05:30 esg-web01 CRON[16701]: pam_unix(cron:session): session closed for user root
+2026-11-18T01:10:02+05:30 meter-gw01 CRON[9884]: pam_unix(cron:session): session closed for user root
+2026-11-18T01:15:04+05:30 meter-gw01 sshd[30793]: Accepted publickey for meteradmin from 10.10.30.10 port 55264 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T01:15:04+05:30 meter-gw01 sshd[3094]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T01:15:19+05:30 meter-gw01 sshd[10566]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T01:20:01+05:30 esg-web01 CRON[18527]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T01:20:01+05:30 meter-gw01 CRON[26063]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T01:20:02+05:30 esg-web01 CRON[10351]: pam_unix(cron:session): session closed for user root
+2026-11-18T01:20:02+05:30 meter-gw01 CRON[10612]: pam_unix(cron:session): session closed for user root
+2026-11-18T01:30:01+05:30 esg-web01 CRON[28331]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T01:30:01+05:30 meter-gw01 CRON[18129]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T01:30:02+05:30 esg-web01 CRON[3616]: pam_unix(cron:session): session closed for user root
+2026-11-18T01:30:02+05:30 meter-gw01 CRON[3688]: pam_unix(cron:session): session closed for user root
+2026-11-18T01:30:09+05:30 meter-gw01 sshd[23349]: Accepted publickey for meteradmin from 10.10.30.10 port 47792 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T01:30:09+05:30 meter-gw01 sshd[10057]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T01:30:22+05:30 meter-gw01 sshd[27878]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T01:40:01+05:30 esg-web01 CRON[20331]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T01:40:01+05:30 meter-gw01 CRON[22071]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T01:40:02+05:30 esg-web01 CRON[5179]: pam_unix(cron:session): session closed for user root
+2026-11-18T01:40:02+05:30 meter-gw01 CRON[4686]: pam_unix(cron:session): session closed for user root
+2026-11-18T01:45:09+05:30 meter-gw01 sshd[12662]: Accepted publickey for meteradmin from 10.10.30.10 port 42494 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T01:45:09+05:30 meter-gw01 sshd[4334]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T01:45:33+05:30 meter-gw01 sshd[6161]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T01:50:01+05:30 esg-web01 CRON[4654]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T01:50:01+05:30 meter-gw01 CRON[14566]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T01:50:02+05:30 esg-web01 CRON[4368]: pam_unix(cron:session): session closed for user root
+2026-11-18T01:50:02+05:30 meter-gw01 CRON[22543]: pam_unix(cron:session): session closed for user root
+2026-11-18T02:00:01+05:30 esg-web01 CRON[12336]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T02:00:01+05:30 meter-gw01 CRON[11272]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T02:00:02+05:30 esg-web01 CRON[14836]: pam_unix(cron:session): session closed for user root
+2026-11-18T02:00:02+05:30 meter-gw01 CRON[3775]: pam_unix(cron:session): session closed for user root
+2026-11-18T02:00:09+05:30 meter-gw01 sshd[15072]: Accepted publickey for meteradmin from 10.10.30.10 port 56129 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T02:00:09+05:30 meter-gw01 sshd[17423]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T02:00:18+05:30 meter-gw01 sshd[19789]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T02:10:01+05:30 esg-web01 CRON[16014]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T02:10:01+05:30 meter-gw01 CRON[18912]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T02:10:02+05:30 esg-web01 CRON[22102]: pam_unix(cron:session): session closed for user root
+2026-11-18T02:10:02+05:30 meter-gw01 CRON[20845]: pam_unix(cron:session): session closed for user root
+2026-11-18T02:15:07+05:30 meter-gw01 sshd[34646]: Accepted publickey for meteradmin from 10.10.30.10 port 46575 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T02:15:07+05:30 meter-gw01 sshd[14319]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T02:15:13+05:30 meter-gw01 sshd[12005]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T02:20:01+05:30 esg-web01 CRON[4310]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T02:20:01+05:30 meter-gw01 CRON[3176]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T02:20:02+05:30 esg-web01 CRON[3312]: pam_unix(cron:session): session closed for user root
+2026-11-18T02:20:02+05:30 meter-gw01 CRON[1435]: pam_unix(cron:session): session closed for user root
+2026-11-18T02:30:01+05:30 esg-web01 CRON[12366]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T02:30:01+05:30 meter-gw01 CRON[19606]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T02:30:02+05:30 esg-web01 CRON[28680]: pam_unix(cron:session): session closed for user root
+2026-11-18T02:30:02+05:30 meter-gw01 CRON[24192]: pam_unix(cron:session): session closed for user root
+2026-11-18T02:30:09+05:30 meter-gw01 sshd[31885]: Accepted publickey for meteradmin from 10.10.30.10 port 45400 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T02:30:09+05:30 meter-gw01 sshd[4631]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T02:30:26+05:30 meter-gw01 sshd[23877]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T02:40:01+05:30 esg-web01 CRON[11426]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T02:40:01+05:30 meter-gw01 CRON[11263]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T02:40:02+05:30 esg-web01 CRON[17736]: pam_unix(cron:session): session closed for user root
+2026-11-18T02:40:02+05:30 meter-gw01 CRON[1001]: pam_unix(cron:session): session closed for user root
+2026-11-18T02:45:05+05:30 meter-gw01 sshd[13890]: Accepted publickey for meteradmin from 10.10.30.10 port 52009 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T02:45:05+05:30 meter-gw01 sshd[17308]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T02:45:14+05:30 meter-gw01 sshd[1358]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T02:50:01+05:30 esg-web01 CRON[18298]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T02:50:01+05:30 meter-gw01 CRON[26471]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T02:50:02+05:30 esg-web01 CRON[13552]: pam_unix(cron:session): session closed for user root
+2026-11-18T02:50:02+05:30 meter-gw01 CRON[21593]: pam_unix(cron:session): session closed for user root
+2026-11-18T03:00:01+05:30 esg-web01 CRON[17907]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T03:00:01+05:30 meter-gw01 CRON[12683]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T03:00:02+05:30 esg-web01 CRON[4351]: pam_unix(cron:session): session closed for user root
+2026-11-18T03:00:02+05:30 meter-gw01 CRON[18107]: pam_unix(cron:session): session closed for user root
+2026-11-18T03:00:06+05:30 meter-gw01 sshd[38155]: Accepted publickey for meteradmin from 10.10.30.10 port 51817 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T03:00:06+05:30 meter-gw01 sshd[19320]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T03:00:15+05:30 meter-gw01 sshd[18137]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T03:10:01+05:30 esg-web01 CRON[1240]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T03:10:01+05:30 meter-gw01 CRON[19449]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T03:10:02+05:30 esg-web01 CRON[23442]: pam_unix(cron:session): session closed for user root
+2026-11-18T03:10:02+05:30 meter-gw01 CRON[11113]: pam_unix(cron:session): session closed for user root
+2026-11-18T03:15:07+05:30 meter-gw01 sshd[13675]: Accepted publickey for meteradmin from 10.10.30.10 port 59391 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T03:15:07+05:30 meter-gw01 sshd[12771]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T03:15:25+05:30 meter-gw01 sshd[27195]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T03:20:01+05:30 esg-web01 CRON[6372]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T03:20:01+05:30 meter-gw01 CRON[2861]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T03:20:02+05:30 esg-web01 CRON[16664]: pam_unix(cron:session): session closed for user root
+2026-11-18T03:20:02+05:30 meter-gw01 CRON[1788]: pam_unix(cron:session): session closed for user root
+2026-11-18T03:30:01+05:30 esg-web01 CRON[21822]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T03:30:01+05:30 meter-gw01 CRON[19434]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T03:30:02+05:30 esg-web01 CRON[28742]: pam_unix(cron:session): session closed for user root
+2026-11-18T03:30:02+05:30 meter-gw01 CRON[29103]: pam_unix(cron:session): session closed for user root
+2026-11-18T03:30:05+05:30 meter-gw01 sshd[4934]: Accepted publickey for meteradmin from 10.10.30.10 port 42664 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T03:30:05+05:30 meter-gw01 sshd[10866]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T03:30:19+05:30 meter-gw01 sshd[12290]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T03:40:01+05:30 esg-web01 CRON[21775]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T03:40:01+05:30 meter-gw01 CRON[10842]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T03:40:02+05:30 esg-web01 CRON[25352]: pam_unix(cron:session): session closed for user root
+2026-11-18T03:40:02+05:30 meter-gw01 CRON[19526]: pam_unix(cron:session): session closed for user root
+2026-11-18T03:45:03+05:30 meter-gw01 sshd[36091]: Accepted publickey for meteradmin from 10.10.30.10 port 44417 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T03:45:03+05:30 meter-gw01 sshd[12662]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T03:45:20+05:30 meter-gw01 sshd[9893]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T03:50:01+05:30 esg-web01 CRON[28059]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T03:50:01+05:30 meter-gw01 CRON[15526]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T03:50:02+05:30 esg-web01 CRON[10441]: pam_unix(cron:session): session closed for user root
+2026-11-18T03:50:02+05:30 meter-gw01 CRON[13664]: pam_unix(cron:session): session closed for user root
+2026-11-18T04:00:01+05:30 esg-web01 CRON[29965]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T04:00:01+05:30 meter-gw01 CRON[2019]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T04:00:02+05:30 esg-web01 CRON[7764]: pam_unix(cron:session): session closed for user root
+2026-11-18T04:00:02+05:30 meter-gw01 CRON[3309]: pam_unix(cron:session): session closed for user root
+2026-11-18T04:00:05+05:30 meter-gw01 sshd[14318]: Accepted publickey for meteradmin from 10.10.30.10 port 51667 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T04:00:05+05:30 meter-gw01 sshd[26101]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T04:00:29+05:30 meter-gw01 sshd[1952]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T04:10:01+05:30 esg-web01 CRON[14743]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T04:10:01+05:30 meter-gw01 CRON[17250]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T04:10:02+05:30 esg-web01 CRON[12933]: pam_unix(cron:session): session closed for user root
+2026-11-18T04:10:02+05:30 meter-gw01 CRON[28066]: pam_unix(cron:session): session closed for user root
+2026-11-18T04:15:03+05:30 meter-gw01 sshd[35454]: Accepted publickey for meteradmin from 10.10.30.10 port 50002 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T04:15:03+05:30 meter-gw01 sshd[13730]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T04:15:26+05:30 meter-gw01 sshd[26426]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T04:20:01+05:30 esg-web01 CRON[11478]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T04:20:01+05:30 meter-gw01 CRON[11264]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T04:20:02+05:30 esg-web01 CRON[29771]: pam_unix(cron:session): session closed for user root
+2026-11-18T04:20:02+05:30 meter-gw01 CRON[6967]: pam_unix(cron:session): session closed for user root
+2026-11-18T04:30:01+05:30 esg-web01 CRON[4131]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T04:30:01+05:30 meter-gw01 CRON[9489]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T04:30:02+05:30 esg-web01 CRON[20942]: pam_unix(cron:session): session closed for user root
+2026-11-18T04:30:02+05:30 meter-gw01 CRON[4738]: pam_unix(cron:session): session closed for user root
+2026-11-18T04:30:03+05:30 meter-gw01 sshd[15550]: Accepted publickey for meteradmin from 10.10.30.10 port 50860 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T04:30:03+05:30 meter-gw01 sshd[21288]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T04:30:23+05:30 meter-gw01 sshd[23634]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T04:40:01+05:30 esg-web01 CRON[16249]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T04:40:01+05:30 meter-gw01 CRON[18938]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T04:40:02+05:30 esg-web01 CRON[24471]: pam_unix(cron:session): session closed for user root
+2026-11-18T04:40:02+05:30 meter-gw01 CRON[16774]: pam_unix(cron:session): session closed for user root
+2026-11-18T04:45:08+05:30 meter-gw01 sshd[36008]: Accepted publickey for meteradmin from 10.10.30.10 port 52182 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T04:45:08+05:30 meter-gw01 sshd[28317]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T04:45:24+05:30 meter-gw01 sshd[12784]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T04:50:01+05:30 esg-web01 CRON[11271]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T04:50:01+05:30 meter-gw01 CRON[23156]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T04:50:02+05:30 esg-web01 CRON[17413]: pam_unix(cron:session): session closed for user root
+2026-11-18T04:50:02+05:30 meter-gw01 CRON[18958]: pam_unix(cron:session): session closed for user root
+2026-11-18T05:00:01+05:30 esg-web01 CRON[24225]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T05:00:01+05:30 meter-gw01 CRON[22362]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T05:00:02+05:30 esg-web01 CRON[17054]: pam_unix(cron:session): session closed for user root
+2026-11-18T05:00:02+05:30 meter-gw01 CRON[17691]: pam_unix(cron:session): session closed for user root
+2026-11-18T05:00:04+05:30 meter-gw01 sshd[34000]: Accepted publickey for meteradmin from 10.10.30.10 port 42500 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T05:00:04+05:30 meter-gw01 sshd[6989]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T05:00:11+05:30 meter-gw01 sshd[24957]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T05:10:01+05:30 esg-web01 CRON[10427]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T05:10:01+05:30 meter-gw01 CRON[22884]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T05:10:02+05:30 esg-web01 CRON[11987]: pam_unix(cron:session): session closed for user root
+2026-11-18T05:10:02+05:30 meter-gw01 CRON[26701]: pam_unix(cron:session): session closed for user root
+2026-11-18T05:15:05+05:30 meter-gw01 sshd[38941]: Accepted publickey for meteradmin from 10.10.30.10 port 45700 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T05:15:05+05:30 meter-gw01 sshd[1632]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T05:15:26+05:30 meter-gw01 sshd[17640]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T05:20:01+05:30 esg-web01 CRON[24637]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T05:20:01+05:30 meter-gw01 CRON[26617]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T05:20:02+05:30 esg-web01 CRON[24958]: pam_unix(cron:session): session closed for user root
+2026-11-18T05:20:02+05:30 meter-gw01 CRON[24398]: pam_unix(cron:session): session closed for user root
+2026-11-18T05:30:01+05:30 esg-web01 CRON[27765]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T05:30:01+05:30 meter-gw01 CRON[4113]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T05:30:02+05:30 esg-web01 CRON[18344]: pam_unix(cron:session): session closed for user root
+2026-11-18T05:30:02+05:30 meter-gw01 CRON[16226]: pam_unix(cron:session): session closed for user root
+2026-11-18T05:30:04+05:30 meter-gw01 sshd[7870]: Accepted publickey for meteradmin from 10.10.30.10 port 44228 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T05:30:04+05:30 meter-gw01 sshd[1145]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T05:30:16+05:30 meter-gw01 sshd[29968]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T05:40:01+05:30 esg-web01 CRON[20006]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T05:40:01+05:30 meter-gw01 CRON[29598]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T05:40:02+05:30 esg-web01 CRON[2876]: pam_unix(cron:session): session closed for user root
+2026-11-18T05:40:02+05:30 meter-gw01 CRON[8651]: pam_unix(cron:session): session closed for user root
+2026-11-18T05:45:08+05:30 meter-gw01 sshd[22368]: Accepted publickey for meteradmin from 10.10.30.10 port 58803 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T05:45:08+05:30 meter-gw01 sshd[29300]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T05:45:25+05:30 meter-gw01 sshd[12433]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T05:50:01+05:30 esg-web01 CRON[24446]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T05:50:01+05:30 meter-gw01 CRON[10177]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T05:50:02+05:30 esg-web01 CRON[6711]: pam_unix(cron:session): session closed for user root
+2026-11-18T05:50:02+05:30 meter-gw01 CRON[29953]: pam_unix(cron:session): session closed for user root
+2026-11-18T06:00:01+05:30 esg-web01 CRON[24402]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T06:00:01+05:30 meter-gw01 CRON[18754]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T06:00:02+05:30 esg-web01 CRON[29895]: pam_unix(cron:session): session closed for user root
+2026-11-18T06:00:02+05:30 meter-gw01 CRON[21808]: pam_unix(cron:session): session closed for user root
+2026-11-18T06:00:04+05:30 meter-gw01 sshd[19156]: Accepted publickey for meteradmin from 10.10.30.10 port 46662 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T06:00:04+05:30 meter-gw01 sshd[18277]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T06:00:16+05:30 meter-gw01 sshd[2473]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T06:10:01+05:30 esg-web01 CRON[22029]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T06:10:01+05:30 meter-gw01 CRON[21773]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T06:10:02+05:30 esg-web01 CRON[7867]: pam_unix(cron:session): session closed for user root
+2026-11-18T06:10:02+05:30 meter-gw01 CRON[11222]: pam_unix(cron:session): session closed for user root
+2026-11-18T06:15:05+05:30 meter-gw01 sshd[28650]: Accepted publickey for meteradmin from 10.10.30.10 port 43297 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T06:15:05+05:30 meter-gw01 sshd[4826]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T06:15:23+05:30 meter-gw01 sshd[11294]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T06:20:01+05:30 esg-web01 CRON[22440]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T06:20:01+05:30 meter-gw01 CRON[10089]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T06:20:02+05:30 esg-web01 CRON[1672]: pam_unix(cron:session): session closed for user root
+2026-11-18T06:20:02+05:30 meter-gw01 CRON[17686]: pam_unix(cron:session): session closed for user root
+2026-11-18T06:30:01+05:30 esg-web01 CRON[11335]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T06:30:01+05:30 meter-gw01 CRON[29443]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T06:30:02+05:30 esg-web01 CRON[16793]: pam_unix(cron:session): session closed for user root
+2026-11-18T06:30:02+05:30 meter-gw01 CRON[21913]: pam_unix(cron:session): session closed for user root
+2026-11-18T06:30:05+05:30 meter-gw01 sshd[21037]: Accepted publickey for meteradmin from 10.10.30.10 port 48995 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T06:30:05+05:30 meter-gw01 sshd[18499]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T06:30:25+05:30 meter-gw01 sshd[29100]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T06:40:01+05:30 esg-web01 CRON[1429]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T06:40:01+05:30 meter-gw01 CRON[2444]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T06:40:02+05:30 esg-web01 CRON[18259]: pam_unix(cron:session): session closed for user root
+2026-11-18T06:40:02+05:30 meter-gw01 CRON[27074]: pam_unix(cron:session): session closed for user root
+2026-11-18T06:45:04+05:30 meter-gw01 sshd[33057]: Accepted publickey for meteradmin from 10.10.30.10 port 52012 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T06:45:04+05:30 meter-gw01 sshd[12974]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T06:45:29+05:30 meter-gw01 sshd[2619]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T06:50:01+05:30 esg-web01 CRON[25574]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T06:50:01+05:30 meter-gw01 CRON[9834]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T06:50:02+05:30 esg-web01 CRON[20439]: pam_unix(cron:session): session closed for user root
+2026-11-18T06:50:02+05:30 meter-gw01 CRON[5790]: pam_unix(cron:session): session closed for user root
+2026-11-18T07:00:01+05:30 esg-web01 CRON[9649]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T07:00:01+05:30 meter-gw01 CRON[9704]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T07:00:02+05:30 esg-web01 CRON[20342]: pam_unix(cron:session): session closed for user root
+2026-11-18T07:00:02+05:30 meter-gw01 CRON[6561]: pam_unix(cron:session): session closed for user root
+2026-11-18T07:00:04+05:30 meter-gw01 sshd[36486]: Accepted publickey for meteradmin from 10.10.30.10 port 51449 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T07:00:04+05:30 meter-gw01 sshd[19009]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T07:00:27+05:30 meter-gw01 sshd[29497]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T07:10:01+05:30 esg-web01 CRON[20748]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T07:10:01+05:30 meter-gw01 CRON[28292]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T07:10:02+05:30 esg-web01 CRON[3972]: pam_unix(cron:session): session closed for user root
+2026-11-18T07:10:02+05:30 meter-gw01 CRON[4773]: pam_unix(cron:session): session closed for user root
+2026-11-18T07:15:08+05:30 meter-gw01 sshd[7345]: Accepted publickey for meteradmin from 10.10.30.10 port 41254 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T07:15:08+05:30 meter-gw01 sshd[15544]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T07:15:17+05:30 meter-gw01 sshd[17235]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T07:20:01+05:30 esg-web01 CRON[11532]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T07:20:01+05:30 meter-gw01 CRON[10404]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T07:20:02+05:30 esg-web01 CRON[20301]: pam_unix(cron:session): session closed for user root
+2026-11-18T07:20:02+05:30 meter-gw01 CRON[6160]: pam_unix(cron:session): session closed for user root
+2026-11-18T07:30:01+05:30 esg-web01 CRON[20886]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T07:30:01+05:30 meter-gw01 CRON[16587]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T07:30:02+05:30 esg-web01 CRON[24720]: pam_unix(cron:session): session closed for user root
+2026-11-18T07:30:02+05:30 meter-gw01 CRON[19093]: pam_unix(cron:session): session closed for user root
+2026-11-18T07:30:04+05:30 meter-gw01 sshd[25480]: Accepted publickey for meteradmin from 10.10.30.10 port 55022 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T07:30:04+05:30 meter-gw01 sshd[2735]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T07:30:10+05:30 meter-gw01 sshd[14517]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T07:40:01+05:30 esg-web01 CRON[18902]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T07:40:01+05:30 meter-gw01 CRON[22022]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T07:40:02+05:30 esg-web01 CRON[16589]: pam_unix(cron:session): session closed for user root
+2026-11-18T07:40:02+05:30 meter-gw01 CRON[26793]: pam_unix(cron:session): session closed for user root
+2026-11-18T07:45:06+05:30 meter-gw01 sshd[1351]: Accepted publickey for meteradmin from 10.10.30.10 port 41626 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T07:45:06+05:30 meter-gw01 sshd[11133]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T07:45:25+05:30 meter-gw01 sshd[24691]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T07:50:01+05:30 esg-web01 CRON[8206]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T07:50:01+05:30 meter-gw01 CRON[1262]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T07:50:02+05:30 esg-web01 CRON[8964]: pam_unix(cron:session): session closed for user root
+2026-11-18T07:50:02+05:30 meter-gw01 CRON[18541]: pam_unix(cron:session): session closed for user root
+2026-11-18T08:00:01+05:30 esg-web01 CRON[3879]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T08:00:01+05:30 meter-gw01 CRON[5379]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T08:00:02+05:30 esg-web01 CRON[8219]: pam_unix(cron:session): session closed for user root
+2026-11-18T08:00:02+05:30 meter-gw01 CRON[14751]: pam_unix(cron:session): session closed for user root
+2026-11-18T08:00:06+05:30 meter-gw01 sshd[20964]: Accepted publickey for meteradmin from 10.10.30.10 port 59395 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T08:00:06+05:30 meter-gw01 sshd[4548]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T08:00:24+05:30 meter-gw01 sshd[17950]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T08:10:01+05:30 esg-web01 CRON[18570]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T08:10:01+05:30 meter-gw01 CRON[4925]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T08:10:02+05:30 esg-web01 CRON[7724]: pam_unix(cron:session): session closed for user root
+2026-11-18T08:10:02+05:30 meter-gw01 CRON[25917]: pam_unix(cron:session): session closed for user root
+2026-11-18T08:15:03+05:30 meter-gw01 sshd[34327]: Accepted publickey for meteradmin from 10.10.30.10 port 40247 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T08:15:03+05:30 meter-gw01 sshd[3655]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T08:15:09+05:30 meter-gw01 sshd[5610]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T08:20:01+05:30 esg-web01 CRON[12733]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T08:20:01+05:30 meter-gw01 CRON[29255]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T08:20:02+05:30 esg-web01 CRON[19482]: pam_unix(cron:session): session closed for user root
+2026-11-18T08:20:02+05:30 meter-gw01 CRON[5037]: pam_unix(cron:session): session closed for user root
+2026-11-18T08:30:01+05:30 esg-web01 CRON[17147]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T08:30:01+05:30 meter-gw01 CRON[29511]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T08:30:02+05:30 esg-web01 CRON[23746]: pam_unix(cron:session): session closed for user root
+2026-11-18T08:30:02+05:30 meter-gw01 CRON[1745]: pam_unix(cron:session): session closed for user root
+2026-11-18T08:30:07+05:30 meter-gw01 sshd[21181]: Accepted publickey for meteradmin from 10.10.30.10 port 41152 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T08:30:07+05:30 meter-gw01 sshd[21792]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T08:30:26+05:30 meter-gw01 sshd[13257]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T08:40:01+05:30 esg-web01 CRON[8200]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T08:40:01+05:30 meter-gw01 CRON[18738]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T08:40:02+05:30 esg-web01 CRON[26642]: pam_unix(cron:session): session closed for user root
+2026-11-18T08:40:02+05:30 meter-gw01 CRON[12677]: pam_unix(cron:session): session closed for user root
+2026-11-18T08:45:08+05:30 meter-gw01 sshd[2539]: Accepted publickey for meteradmin from 10.10.30.10 port 47032 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T08:45:08+05:30 meter-gw01 sshd[19627]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T08:45:33+05:30 meter-gw01 sshd[23983]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T08:50:01+05:30 esg-web01 CRON[15246]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T08:50:01+05:30 meter-gw01 CRON[5677]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T08:50:02+05:30 esg-web01 CRON[18562]: pam_unix(cron:session): session closed for user root
+2026-11-18T08:50:02+05:30 meter-gw01 CRON[24605]: pam_unix(cron:session): session closed for user root
+2026-11-18T09:00:01+05:30 esg-web01 CRON[21158]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T09:00:01+05:30 meter-gw01 CRON[19301]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T09:00:02+05:30 esg-web01 CRON[8632]: pam_unix(cron:session): session closed for user root
+2026-11-18T09:00:02+05:30 meter-gw01 CRON[12368]: pam_unix(cron:session): session closed for user root
+2026-11-18T09:00:04+05:30 meter-gw01 sshd[31737]: Accepted publickey for meteradmin from 10.10.30.10 port 45116 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T09:00:04+05:30 meter-gw01 sshd[13846]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T09:00:25+05:30 meter-gw01 sshd[22607]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T09:10:01+05:30 esg-web01 CRON[15053]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T09:10:01+05:30 meter-gw01 CRON[3362]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T09:10:02+05:30 esg-web01 CRON[24353]: pam_unix(cron:session): session closed for user root
+2026-11-18T09:10:02+05:30 meter-gw01 CRON[16214]: pam_unix(cron:session): session closed for user root
+2026-11-18T09:15:08+05:30 meter-gw01 sshd[35834]: Accepted publickey for meteradmin from 10.10.30.10 port 58377 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T09:15:08+05:30 meter-gw01 sshd[20793]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T09:15:13+05:30 meter-gw01 sshd[3446]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T09:20:01+05:30 esg-web01 CRON[9760]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T09:20:01+05:30 meter-gw01 CRON[22432]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T09:20:02+05:30 esg-web01 CRON[10103]: pam_unix(cron:session): session closed for user root
+2026-11-18T09:20:02+05:30 meter-gw01 CRON[27034]: pam_unix(cron:session): session closed for user root
+2026-11-18T09:30:01+05:30 esg-web01 CRON[21910]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T09:30:01+05:30 meter-gw01 CRON[5895]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T09:30:02+05:30 esg-web01 CRON[12369]: pam_unix(cron:session): session closed for user root
+2026-11-18T09:30:02+05:30 meter-gw01 CRON[3369]: pam_unix(cron:session): session closed for user root
+2026-11-18T09:30:06+05:30 meter-gw01 sshd[27189]: Accepted publickey for meteradmin from 10.10.30.10 port 48437 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T09:30:06+05:30 meter-gw01 sshd[21087]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T09:30:17+05:30 meter-gw01 sshd[11607]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T09:32:04+05:30 meter-gw01 sshd[7784]: Failed password for suresh.rao from 10.10.40.60 port 45134 ssh2
+2026-11-18T09:32:13+05:30 meter-gw01 sshd[32762]: Failed password for suresh.rao from 10.10.40.60 port 59449 ssh2
+2026-11-18T09:32:22+05:30 meter-gw01 sshd[22987]: Failed password for suresh.rao from 10.10.40.60 port 45949 ssh2
+2026-11-18T09:32:40+05:30 meter-gw01 sshd[6831]: Accepted password for suresh.rao from 10.10.40.60 port 51877 ssh2
+2026-11-18T09:33:12+05:30 meter-gw01 sudo: suresh.rao : TTY=pts/3 ; PWD=/home/suresh.rao ; USER=root ; COMMAND=/usr/bin/systemctl status meterd
+2026-11-18T09:35:59+05:30 meter-gw01 sudo: suresh.rao : TTY=pts/2 ; PWD=/home/suresh.rao ; USER=root ; COMMAND=/usr/bin/journalctl -u meterd -n 100
+2026-11-18T09:40:01+05:30 esg-web01 CRON[19354]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T09:40:01+05:30 meter-gw01 CRON[26873]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T09:40:02+05:30 esg-web01 CRON[16723]: pam_unix(cron:session): session closed for user root
+2026-11-18T09:40:02+05:30 meter-gw01 CRON[26804]: pam_unix(cron:session): session closed for user root
+2026-11-18T09:40:58+05:30 esg-web01 sshd[23708]: Accepted publickey for amit.verma from 10.10.40.50 port 44569 ssh2: RSA SHA256:aV3rmaKEY
+2026-11-18T09:41:38+05:30 esg-web01 sudo: amit.verma : TTY=pts/0 ; PWD=/home/amit.verma ; USER=root ; COMMAND=/usr/bin/systemctl reload apache2
+2026-11-18T09:41:45+05:30 meter-gw01 sudo: suresh.rao : TTY=pts/3 ; PWD=/home/suresh.rao ; USER=root ; COMMAND=/usr/bin/systemctl restart meterd
+2026-11-18T09:43:21+05:30 esg-web01 sudo: amit.verma : TTY=pts/1 ; PWD=/home/amit.verma ; USER=root ; COMMAND=/usr/bin/tail -n 200 /var/log/apache2/error.log
+2026-11-18T09:45:08+05:30 meter-gw01 sshd[27335]: Accepted publickey for meteradmin from 10.10.30.10 port 48344 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T09:45:08+05:30 meter-gw01 sshd[16339]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T09:45:26+05:30 meter-gw01 sshd[23354]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T09:50:01+05:30 esg-web01 CRON[29960]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T09:50:01+05:30 meter-gw01 CRON[27934]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T09:50:02+05:30 esg-web01 CRON[13121]: pam_unix(cron:session): session closed for user root
+2026-11-18T09:50:02+05:30 meter-gw01 CRON[24200]: pam_unix(cron:session): session closed for user root
+2026-11-18T10:00:01+05:30 esg-web01 CRON[1383]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T10:00:01+05:30 meter-gw01 CRON[17332]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T10:00:02+05:30 esg-web01 CRON[11034]: pam_unix(cron:session): session closed for user root
+2026-11-18T10:00:02+05:30 meter-gw01 CRON[3056]: pam_unix(cron:session): session closed for user root
+2026-11-18T10:00:04+05:30 meter-gw01 sshd[20894]: Accepted publickey for meteradmin from 10.10.30.10 port 46460 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T10:00:04+05:30 meter-gw01 sshd[11016]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T10:00:20+05:30 meter-gw01 sshd[27583]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T10:10:01+05:30 esg-web01 CRON[5937]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T10:10:01+05:30 meter-gw01 CRON[21460]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T10:10:02+05:30 esg-web01 CRON[15835]: pam_unix(cron:session): session closed for user root
+2026-11-18T10:10:02+05:30 meter-gw01 CRON[19656]: pam_unix(cron:session): session closed for user root
+2026-11-18T10:15:06+05:30 meter-gw01 sshd[27994]: Accepted publickey for meteradmin from 10.10.30.10 port 56527 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T10:15:06+05:30 meter-gw01 sshd[17907]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T10:15:16+05:30 meter-gw01 sshd[25086]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T10:20:01+05:30 esg-web01 CRON[5722]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T10:20:01+05:30 meter-gw01 CRON[28142]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T10:20:02+05:30 esg-web01 CRON[6822]: pam_unix(cron:session): session closed for user root
+2026-11-18T10:20:02+05:30 meter-gw01 CRON[13576]: pam_unix(cron:session): session closed for user root
+2026-11-18T10:30:01+05:30 esg-web01 CRON[14519]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T10:30:01+05:30 meter-gw01 CRON[17185]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T10:30:02+05:30 esg-web01 CRON[16757]: pam_unix(cron:session): session closed for user root
+2026-11-18T10:30:02+05:30 meter-gw01 CRON[24371]: pam_unix(cron:session): session closed for user root
+2026-11-18T10:30:03+05:30 meter-gw01 sshd[8591]: Accepted publickey for meteradmin from 10.10.30.10 port 51920 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T10:30:03+05:30 meter-gw01 sshd[7062]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T10:30:12+05:30 meter-gw01 sshd[22631]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T10:40:01+05:30 esg-web01 CRON[3104]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T10:40:01+05:30 meter-gw01 CRON[12059]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T10:40:02+05:30 esg-web01 CRON[4584]: pam_unix(cron:session): session closed for user root
+2026-11-18T10:40:02+05:30 meter-gw01 CRON[19436]: pam_unix(cron:session): session closed for user root
+2026-11-18T10:45:05+05:30 meter-gw01 sshd[5452]: Accepted publickey for meteradmin from 10.10.30.10 port 57677 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T10:45:05+05:30 meter-gw01 sshd[9820]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T10:45:19+05:30 meter-gw01 sshd[19674]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T10:50:01+05:30 esg-web01 CRON[11185]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T10:50:01+05:30 meter-gw01 CRON[24944]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T10:50:02+05:30 esg-web01 CRON[2641]: pam_unix(cron:session): session closed for user root
+2026-11-18T10:50:02+05:30 meter-gw01 CRON[22326]: pam_unix(cron:session): session closed for user root
+2026-11-18T11:00:01+05:30 esg-web01 CRON[7980]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T11:00:01+05:30 meter-gw01 CRON[9052]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T11:00:02+05:30 esg-web01 CRON[15748]: pam_unix(cron:session): session closed for user root
+2026-11-18T11:00:02+05:30 meter-gw01 CRON[19208]: pam_unix(cron:session): session closed for user root
+2026-11-18T11:00:08+05:30 meter-gw01 sshd[37124]: Accepted publickey for meteradmin from 10.10.30.10 port 58728 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T11:00:08+05:30 meter-gw01 sshd[22158]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T11:00:25+05:30 meter-gw01 sshd[14510]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T11:10:01+05:30 esg-web01 CRON[4055]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T11:10:01+05:30 meter-gw01 CRON[15701]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T11:10:02+05:30 esg-web01 CRON[4324]: pam_unix(cron:session): session closed for user root
+2026-11-18T11:10:02+05:30 meter-gw01 CRON[7625]: pam_unix(cron:session): session closed for user root
+2026-11-18T11:12:04+05:30 meter-gw01 sshd[10245]: Failed password for root from 10.10.10.21 port 53898 ssh2
+2026-11-18T11:12:10+05:30 meter-gw01 sshd[34643]: Failed password for meteradmin from 10.10.10.21 port 41483 ssh2
+2026-11-18T11:12:15+05:30 meter-gw01 sshd[27450]: Failed password for meteradmin from 10.10.10.21 port 59318 ssh2
+2026-11-18T11:12:19+05:30 meter-gw01 sshd[12528]: Failed password for meteradmin from 10.10.10.21 port 59414 ssh2
+2026-11-18T11:12:25+05:30 meter-gw01 sshd[10286]: Failed password for meteradmin from 10.10.10.21 port 49976 ssh2
+2026-11-18T11:12:30+05:30 meter-gw01 sshd[10728]: Failed password for invalid user admin from 10.10.10.21 port 56763 ssh2
+2026-11-18T11:12:36+05:30 meter-gw01 sshd[25105]: Failed password for meteradmin from 10.10.10.21 port 50063 ssh2
+2026-11-18T11:12:39+05:30 meter-gw01 sshd[1719]: Failed password for meteradmin from 10.10.10.21 port 48148 ssh2
+2026-11-18T11:12:43+05:30 meter-gw01 sshd[6393]: Failed password for meteradmin from 10.10.10.21 port 59127 ssh2
+2026-11-18T11:12:48+05:30 meter-gw01 sshd[19010]: Failed password for meteradmin from 10.10.10.21 port 45952 ssh2
+2026-11-18T11:12:51+05:30 meter-gw01 sshd[31896]: Failed password for invalid user admin from 10.10.10.21 port 55140 ssh2
+2026-11-18T11:12:55+05:30 meter-gw01 sshd[14365]: Failed password for meteradmin from 10.10.10.21 port 44189 ssh2
+2026-11-18T11:13:01+05:30 meter-gw01 sshd[15460]: Failed password for meteradmin from 10.10.10.21 port 57530 ssh2
+2026-11-18T11:13:07+05:30 meter-gw01 sshd[3418]: Failed password for meteradmin from 10.10.10.21 port 55367 ssh2
+2026-11-18T11:13:13+05:30 meter-gw01 sshd[10478]: Failed password for meteradmin from 10.10.10.21 port 49178 ssh2
+2026-11-18T11:13:17+05:30 meter-gw01 sshd[10895]: Failed password for root from 10.10.10.21 port 49772 ssh2
+2026-11-18T11:13:23+05:30 meter-gw01 sshd[29661]: Failed password for meteradmin from 10.10.10.21 port 45412 ssh2
+2026-11-18T11:13:28+05:30 meter-gw01 sshd[4343]: Failed password for meteradmin from 10.10.10.21 port 53212 ssh2
+2026-11-18T11:13:34+05:30 meter-gw01 sshd[12460]: Failed password for meteradmin from 10.10.10.21 port 40830 ssh2
+2026-11-18T11:13:40+05:30 meter-gw01 sshd[2629]: Failed password for meteradmin from 10.10.10.21 port 47026 ssh2
+2026-11-18T11:13:45+05:30 meter-gw01 sshd[11016]: Failed password for invalid user admin from 10.10.10.21 port 51581 ssh2
+2026-11-18T11:13:51+05:30 meter-gw01 sshd[6911]: Failed password for meteradmin from 10.10.10.21 port 47802 ssh2
+2026-11-18T11:13:55+05:30 meter-gw01 sshd[35168]: Failed password for meteradmin from 10.10.10.21 port 50157 ssh2
+2026-11-18T11:13:59+05:30 meter-gw01 sshd[35702]: Failed password for meteradmin from 10.10.10.21 port 42619 ssh2
+2026-11-18T11:14:02+05:30 meter-gw01 sshd[5696]: Failed password for meteradmin from 10.10.10.21 port 56833 ssh2
+2026-11-18T11:14:07+05:30 meter-gw01 sshd[35069]: Failed password for root from 10.10.10.21 port 59704 ssh2
+2026-11-18T11:14:13+05:30 meter-gw01 sshd[24861]: Failed password for meteradmin from 10.10.10.21 port 47135 ssh2
+2026-11-18T11:14:17+05:30 meter-gw01 sshd[10927]: Failed password for meteradmin from 10.10.10.21 port 48659 ssh2
+2026-11-18T11:14:20+05:30 meter-gw01 sshd[23566]: Failed password for meteradmin from 10.10.10.21 port 56556 ssh2
+2026-11-18T11:14:23+05:30 meter-gw01 sshd[38787]: Failed password for meteradmin from 10.10.10.21 port 48814 ssh2
+2026-11-18T11:14:27+05:30 meter-gw01 sshd[18017]: Failed password for invalid user admin from 10.10.10.21 port 53161 ssh2
+2026-11-18T11:14:32+05:30 meter-gw01 sshd[1599]: Failed password for meteradmin from 10.10.10.21 port 53006 ssh2
+2026-11-18T11:14:36+05:30 meter-gw01 sshd[35138]: Failed password for meteradmin from 10.10.10.21 port 47240 ssh2
+2026-11-18T11:14:39+05:30 meter-gw01 sshd[34603]: Failed password for meteradmin from 10.10.10.21 port 44758 ssh2
+2026-11-18T11:14:42+05:30 meter-gw01 sshd[23842]: Failed password for meteradmin from 10.10.10.21 port 52280 ssh2
+2026-11-18T11:14:47+05:30 meter-gw01 sshd[33174]: Failed password for root from 10.10.10.21 port 44611 ssh2
+2026-11-18T11:14:53+05:30 meter-gw01 sshd[30706]: Failed password for meteradmin from 10.10.10.21 port 54872 ssh2
+2026-11-18T11:14:59+05:30 meter-gw01 sshd[19769]: Failed password for meteradmin from 10.10.10.21 port 52268 ssh2
+2026-11-18T11:15:02+05:30 meter-gw01 sshd[36258]: Failed password for meteradmin from 10.10.10.21 port 45136 ssh2
+2026-11-18T11:15:03+05:30 meter-gw01 sshd[29396]: Accepted publickey for meteradmin from 10.10.30.10 port 56090 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T11:15:03+05:30 meter-gw01 sshd[18393]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T11:15:05+05:30 meter-gw01 sshd[24876]: Failed password for meteradmin from 10.10.10.21 port 43516 ssh2
+2026-11-18T11:15:09+05:30 meter-gw01 sshd[29233]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T11:15:09+05:30 meter-gw01 sshd[1739]: Failed password for invalid user admin from 10.10.10.21 port 52365 ssh2
+2026-11-18T11:15:14+05:30 meter-gw01 sshd[5390]: Failed password for meteradmin from 10.10.10.21 port 53179 ssh2
+2026-11-18T11:15:18+05:30 meter-gw01 sshd[30507]: Failed password for meteradmin from 10.10.10.21 port 49577 ssh2
+2026-11-18T11:15:21+05:30 meter-gw01 sshd[26444]: Failed password for meteradmin from 10.10.10.21 port 51377 ssh2
+2026-11-18T11:15:26+05:30 meter-gw01 sshd[4501]: Failed password for meteradmin from 10.10.10.21 port 41336 ssh2
+2026-11-18T11:15:32+05:30 meter-gw01 sshd[21694]: Failed password for invalid user admin from 10.10.10.21 port 59430 ssh2
+2026-11-18T11:15:48+05:30 meter-gw01 sshd[2786]: Accepted password for meteradmin from 10.10.10.21 port 50311 ssh2
+2026-11-18T11:15:48+05:30 meter-gw01 sshd[28137]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T11:17:10+05:30 meter-gw01 sudo: meteradmin : TTY=pts/1 ; PWD=/home/meteradmin ; USER=root ; COMMAND=/usr/bin/id
+2026-11-18T11:18:31+05:30 meter-gw01 sudo: meteradmin : TTY=pts/0 ; PWD=/home/meteradmin ; USER=root ; COMMAND=/bin/tar czf /tmp/.m.tgz /var/lib/meterdata /etc/meter-gw
+2026-11-18T11:19:02+05:30 meter-gw01 sudo: meteradmin : TTY=pts/1 ; PWD=/home/meteradmin ; USER=root ; COMMAND=/bin/chmod 644 /tmp/.m.tgz
+2026-11-18T11:20:01+05:30 esg-web01 CRON[28356]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T11:20:01+05:30 meter-gw01 CRON[19862]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T11:20:02+05:30 esg-web01 CRON[24412]: pam_unix(cron:session): session closed for user root
+2026-11-18T11:20:02+05:30 meter-gw01 CRON[1219]: pam_unix(cron:session): session closed for user root
+2026-11-18T11:22:14+05:30 meter-gw01 sshd[17218]: Accepted password for meteradmin from 10.10.10.21 port 50402 ssh2
+2026-11-18T11:30:01+05:30 esg-web01 CRON[24964]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T11:30:01+05:30 meter-gw01 CRON[12889]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T11:30:02+05:30 esg-web01 CRON[14475]: pam_unix(cron:session): session closed for user root
+2026-11-18T11:30:02+05:30 meter-gw01 CRON[29459]: pam_unix(cron:session): session closed for user root
+2026-11-18T11:30:03+05:30 meter-gw01 sshd[31387]: Accepted publickey for meteradmin from 10.10.30.10 port 43113 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T11:30:03+05:30 meter-gw01 sshd[28098]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T11:30:23+05:30 meter-gw01 sshd[23274]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T11:40:01+05:30 esg-web01 CRON[27866]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T11:40:01+05:30 meter-gw01 CRON[23345]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T11:40:02+05:30 esg-web01 CRON[4901]: pam_unix(cron:session): session closed for user root
+2026-11-18T11:40:02+05:30 meter-gw01 CRON[27694]: pam_unix(cron:session): session closed for user root
+2026-11-18T11:45:07+05:30 meter-gw01 sshd[34351]: Accepted publickey for meteradmin from 10.10.30.10 port 42999 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T11:45:07+05:30 meter-gw01 sshd[23060]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T11:45:30+05:30 meter-gw01 sshd[24388]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T11:50:01+05:30 esg-web01 CRON[6771]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T11:50:01+05:30 meter-gw01 CRON[22911]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T11:50:02+05:30 esg-web01 CRON[7207]: pam_unix(cron:session): session closed for user root
+2026-11-18T11:50:02+05:30 meter-gw01 CRON[11780]: pam_unix(cron:session): session closed for user root
+2026-11-18T12:00:01+05:30 esg-web01 CRON[3995]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T12:00:01+05:30 meter-gw01 CRON[4648]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T12:00:02+05:30 esg-web01 CRON[27676]: pam_unix(cron:session): session closed for user root
+2026-11-18T12:00:02+05:30 meter-gw01 CRON[22368]: pam_unix(cron:session): session closed for user root
+2026-11-18T12:00:06+05:30 meter-gw01 sshd[5089]: Accepted publickey for meteradmin from 10.10.30.10 port 56841 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T12:00:06+05:30 meter-gw01 sshd[16827]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T12:00:25+05:30 meter-gw01 sshd[26780]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T12:10:01+05:30 esg-web01 CRON[3107]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T12:10:01+05:30 meter-gw01 CRON[4525]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T12:10:02+05:30 esg-web01 CRON[4601]: pam_unix(cron:session): session closed for user root
+2026-11-18T12:10:02+05:30 meter-gw01 CRON[21471]: pam_unix(cron:session): session closed for user root
+2026-11-18T12:15:08+05:30 meter-gw01 sshd[5785]: Accepted publickey for meteradmin from 10.10.30.10 port 41559 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T12:15:08+05:30 meter-gw01 sshd[9435]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T12:15:29+05:30 meter-gw01 sshd[22651]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T12:20:01+05:30 esg-web01 CRON[20602]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T12:20:01+05:30 meter-gw01 CRON[17100]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T12:20:02+05:30 esg-web01 CRON[4883]: pam_unix(cron:session): session closed for user root
+2026-11-18T12:20:02+05:30 meter-gw01 CRON[29319]: pam_unix(cron:session): session closed for user root
+2026-11-18T12:30:01+05:30 esg-web01 CRON[22900]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T12:30:01+05:30 meter-gw01 CRON[16495]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T12:30:02+05:30 esg-web01 CRON[15756]: pam_unix(cron:session): session closed for user root
+2026-11-18T12:30:02+05:30 meter-gw01 CRON[12556]: pam_unix(cron:session): session closed for user root
+2026-11-18T12:30:03+05:30 meter-gw01 sshd[1203]: Accepted publickey for meteradmin from 10.10.30.10 port 47167 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T12:30:03+05:30 meter-gw01 sshd[28312]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T12:30:20+05:30 meter-gw01 sshd[8598]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T12:40:01+05:30 esg-web01 CRON[15894]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T12:40:01+05:30 meter-gw01 CRON[1476]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T12:40:02+05:30 esg-web01 CRON[27825]: pam_unix(cron:session): session closed for user root
+2026-11-18T12:40:02+05:30 meter-gw01 CRON[11527]: pam_unix(cron:session): session closed for user root
+2026-11-18T12:45:04+05:30 meter-gw01 sshd[39107]: Accepted publickey for meteradmin from 10.10.30.10 port 59647 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T12:45:04+05:30 meter-gw01 sshd[27079]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T12:45:27+05:30 meter-gw01 sshd[3618]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T12:50:01+05:30 esg-web01 CRON[24361]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T12:50:01+05:30 meter-gw01 CRON[4301]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T12:50:02+05:30 esg-web01 CRON[5260]: pam_unix(cron:session): session closed for user root
+2026-11-18T12:50:02+05:30 meter-gw01 CRON[10427]: pam_unix(cron:session): session closed for user root
+2026-11-18T13:00:01+05:30 esg-web01 CRON[29880]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T13:00:01+05:30 meter-gw01 CRON[7943]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T13:00:02+05:30 esg-web01 CRON[3878]: pam_unix(cron:session): session closed for user root
+2026-11-18T13:00:02+05:30 meter-gw01 CRON[23680]: pam_unix(cron:session): session closed for user root
+2026-11-18T13:00:06+05:30 meter-gw01 sshd[23692]: Accepted publickey for meteradmin from 10.10.30.10 port 48071 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T13:00:06+05:30 meter-gw01 sshd[21380]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T13:00:31+05:30 meter-gw01 sshd[14693]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T13:10:01+05:30 esg-web01 CRON[17370]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T13:10:01+05:30 meter-gw01 CRON[21329]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T13:10:02+05:30 esg-web01 CRON[7885]: pam_unix(cron:session): session closed for user root
+2026-11-18T13:10:02+05:30 meter-gw01 CRON[10367]: pam_unix(cron:session): session closed for user root
+2026-11-18T13:15:09+05:30 meter-gw01 sshd[30229]: Accepted publickey for meteradmin from 10.10.30.10 port 56677 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T13:15:09+05:30 meter-gw01 sshd[8560]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T13:15:23+05:30 meter-gw01 sshd[17774]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T13:20:01+05:30 esg-web01 CRON[14088]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T13:20:01+05:30 meter-gw01 CRON[6742]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T13:20:02+05:30 esg-web01 CRON[16613]: pam_unix(cron:session): session closed for user root
+2026-11-18T13:20:02+05:30 meter-gw01 CRON[18617]: pam_unix(cron:session): session closed for user root
+2026-11-18T13:30:01+05:30 esg-web01 CRON[15924]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T13:30:01+05:30 meter-gw01 CRON[17650]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T13:30:02+05:30 esg-web01 CRON[1260]: pam_unix(cron:session): session closed for user root
+2026-11-18T13:30:02+05:30 meter-gw01 CRON[6144]: pam_unix(cron:session): session closed for user root
+2026-11-18T13:30:05+05:30 meter-gw01 sshd[2995]: Accepted publickey for meteradmin from 10.10.30.10 port 40169 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T13:30:05+05:30 meter-gw01 sshd[10878]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T13:30:19+05:30 meter-gw01 sshd[3572]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T13:40:01+05:30 esg-web01 CRON[4406]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T13:40:01+05:30 meter-gw01 CRON[5708]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T13:40:02+05:30 esg-web01 CRON[6552]: pam_unix(cron:session): session closed for user root
+2026-11-18T13:40:02+05:30 meter-gw01 CRON[4108]: pam_unix(cron:session): session closed for user root
+2026-11-18T13:45:09+05:30 meter-gw01 sshd[10903]: Accepted publickey for meteradmin from 10.10.30.10 port 47389 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T13:45:09+05:30 meter-gw01 sshd[2397]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T13:45:33+05:30 meter-gw01 sshd[11861]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T13:50:01+05:30 esg-web01 CRON[21356]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T13:50:01+05:30 meter-gw01 CRON[7835]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T13:50:02+05:30 esg-web01 CRON[12229]: pam_unix(cron:session): session closed for user root
+2026-11-18T13:50:02+05:30 meter-gw01 CRON[3822]: pam_unix(cron:session): session closed for user root
+2026-11-18T14:00:01+05:30 esg-web01 CRON[8305]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T14:00:01+05:30 meter-gw01 CRON[14722]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T14:00:02+05:30 esg-web01 CRON[1412]: pam_unix(cron:session): session closed for user root
+2026-11-18T14:00:02+05:30 meter-gw01 CRON[4601]: pam_unix(cron:session): session closed for user root
+2026-11-18T14:00:09+05:30 meter-gw01 sshd[25775]: Accepted publickey for meteradmin from 10.10.30.10 port 43191 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T14:00:09+05:30 meter-gw01 sshd[1116]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T14:00:31+05:30 meter-gw01 sshd[15394]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T14:10:01+05:30 esg-web01 CRON[1847]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T14:10:01+05:30 meter-gw01 CRON[27922]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T14:10:02+05:30 esg-web01 CRON[29345]: pam_unix(cron:session): session closed for user root
+2026-11-18T14:10:02+05:30 meter-gw01 CRON[28286]: pam_unix(cron:session): session closed for user root
+2026-11-18T14:15:06+05:30 meter-gw01 sshd[24920]: Accepted publickey for meteradmin from 10.10.30.10 port 49721 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T14:15:06+05:30 meter-gw01 sshd[8477]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T14:15:13+05:30 meter-gw01 sshd[29654]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T14:20:01+05:30 esg-web01 CRON[7534]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T14:20:01+05:30 meter-gw01 CRON[2488]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T14:20:02+05:30 esg-web01 CRON[22188]: pam_unix(cron:session): session closed for user root
+2026-11-18T14:20:02+05:30 meter-gw01 CRON[3844]: pam_unix(cron:session): session closed for user root
+2026-11-18T14:30:01+05:30 esg-web01 CRON[14245]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T14:30:01+05:30 meter-gw01 CRON[3846]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T14:30:02+05:30 esg-web01 CRON[3678]: pam_unix(cron:session): session closed for user root
+2026-11-18T14:30:02+05:30 meter-gw01 CRON[7857]: pam_unix(cron:session): session closed for user root
+2026-11-18T14:30:08+05:30 meter-gw01 sshd[28970]: Accepted publickey for meteradmin from 10.10.30.10 port 42832 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T14:30:08+05:30 meter-gw01 sshd[15934]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T14:30:25+05:30 meter-gw01 sshd[11555]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T14:40:01+05:30 esg-web01 CRON[4053]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T14:40:01+05:30 meter-gw01 CRON[24114]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T14:40:02+05:30 esg-web01 CRON[24167]: pam_unix(cron:session): session closed for user root
+2026-11-18T14:40:02+05:30 meter-gw01 CRON[25144]: pam_unix(cron:session): session closed for user root
+2026-11-18T14:45:07+05:30 meter-gw01 sshd[8446]: Accepted publickey for meteradmin from 10.10.30.10 port 45170 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T14:45:07+05:30 meter-gw01 sshd[16267]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T14:45:19+05:30 meter-gw01 sshd[25415]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T14:50:01+05:30 esg-web01 CRON[10686]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T14:50:01+05:30 meter-gw01 CRON[10299]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T14:50:02+05:30 esg-web01 CRON[16701]: pam_unix(cron:session): session closed for user root
+2026-11-18T14:50:02+05:30 meter-gw01 CRON[12873]: pam_unix(cron:session): session closed for user root
+2026-11-18T15:00:01+05:30 esg-web01 CRON[16821]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T15:00:01+05:30 meter-gw01 CRON[19577]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T15:00:02+05:30 esg-web01 CRON[14708]: pam_unix(cron:session): session closed for user root
+2026-11-18T15:00:02+05:30 meter-gw01 CRON[29716]: pam_unix(cron:session): session closed for user root
+2026-11-18T15:00:03+05:30 meter-gw01 sshd[23065]: Accepted publickey for meteradmin from 10.10.30.10 port 45797 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T15:00:03+05:30 meter-gw01 sshd[20813]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T15:00:27+05:30 meter-gw01 sshd[27713]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T15:10:01+05:30 esg-web01 CRON[20218]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T15:10:01+05:30 meter-gw01 CRON[29446]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T15:10:02+05:30 esg-web01 CRON[29200]: pam_unix(cron:session): session closed for user root
+2026-11-18T15:10:02+05:30 meter-gw01 CRON[22731]: pam_unix(cron:session): session closed for user root
+2026-11-18T15:12:02+05:30 esg-web01 sshd[3301]: Accepted publickey for amit.verma from 10.10.40.50 port 50385 ssh2: RSA SHA256:aV3rmaKEY
+2026-11-18T15:12:42+05:30 esg-web01 sudo: amit.verma : TTY=pts/1 ; PWD=/home/amit.verma ; USER=root ; COMMAND=/usr/bin/apt-get update
+2026-11-18T15:14:08+05:30 esg-web01 sudo: amit.verma : TTY=pts/3 ; PWD=/home/amit.verma ; USER=root ; COMMAND=/usr/bin/apt-get -y upgrade openssl
+2026-11-18T15:15:05+05:30 meter-gw01 sshd[9944]: Accepted publickey for meteradmin from 10.10.30.10 port 56153 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T15:15:05+05:30 meter-gw01 sshd[27427]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T15:15:27+05:30 meter-gw01 sshd[21399]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T15:20:01+05:30 esg-web01 CRON[4508]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T15:20:01+05:30 meter-gw01 CRON[18667]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T15:20:02+05:30 esg-web01 CRON[15910]: pam_unix(cron:session): session closed for user root
+2026-11-18T15:20:02+05:30 meter-gw01 CRON[7772]: pam_unix(cron:session): session closed for user root
+2026-11-18T15:30:01+05:30 esg-web01 CRON[7750]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T15:30:01+05:30 meter-gw01 CRON[27227]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T15:30:02+05:30 esg-web01 CRON[4488]: pam_unix(cron:session): session closed for user root
+2026-11-18T15:30:02+05:30 meter-gw01 CRON[22712]: pam_unix(cron:session): session closed for user root
+2026-11-18T15:30:08+05:30 meter-gw01 sshd[11193]: Accepted publickey for meteradmin from 10.10.30.10 port 42107 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T15:30:08+05:30 meter-gw01 sshd[2985]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T15:30:21+05:30 meter-gw01 sshd[1773]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T15:40:01+05:30 esg-web01 CRON[10842]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T15:40:01+05:30 meter-gw01 CRON[27627]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T15:40:02+05:30 esg-web01 CRON[23398]: pam_unix(cron:session): session closed for user root
+2026-11-18T15:40:02+05:30 meter-gw01 CRON[25850]: pam_unix(cron:session): session closed for user root
+2026-11-18T15:45:08+05:30 meter-gw01 sshd[31315]: Accepted publickey for meteradmin from 10.10.30.10 port 44791 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T15:45:08+05:30 meter-gw01 sshd[3484]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T15:45:19+05:30 meter-gw01 sshd[4119]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T15:50:01+05:30 esg-web01 CRON[9719]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T15:50:01+05:30 meter-gw01 CRON[19583]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T15:50:02+05:30 esg-web01 CRON[29388]: pam_unix(cron:session): session closed for user root
+2026-11-18T15:50:02+05:30 meter-gw01 CRON[7679]: pam_unix(cron:session): session closed for user root
+2026-11-18T16:00:01+05:30 esg-web01 CRON[11283]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T16:00:01+05:30 meter-gw01 CRON[27362]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T16:00:02+05:30 esg-web01 CRON[26783]: pam_unix(cron:session): session closed for user root
+2026-11-18T16:00:02+05:30 meter-gw01 CRON[17264]: pam_unix(cron:session): session closed for user root
+2026-11-18T16:00:06+05:30 meter-gw01 sshd[8029]: Accepted publickey for meteradmin from 10.10.30.10 port 58503 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T16:00:06+05:30 meter-gw01 sshd[4089]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T16:00:24+05:30 meter-gw01 sshd[24073]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T16:10:01+05:30 esg-web01 CRON[26523]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T16:10:01+05:30 meter-gw01 CRON[24913]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T16:10:02+05:30 esg-web01 CRON[13667]: pam_unix(cron:session): session closed for user root
+2026-11-18T16:10:02+05:30 meter-gw01 CRON[23958]: pam_unix(cron:session): session closed for user root
+2026-11-18T16:15:07+05:30 meter-gw01 sshd[30670]: Accepted publickey for meteradmin from 10.10.30.10 port 49334 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T16:15:07+05:30 meter-gw01 sshd[20117]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T16:15:18+05:30 meter-gw01 sshd[23869]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T16:20:01+05:30 esg-web01 CRON[12041]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T16:20:01+05:30 meter-gw01 CRON[1477]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T16:20:02+05:30 esg-web01 CRON[11106]: pam_unix(cron:session): session closed for user root
+2026-11-18T16:20:02+05:30 meter-gw01 CRON[8898]: pam_unix(cron:session): session closed for user root
+2026-11-18T16:20:05+05:30 meter-gw01 sshd[24298]: Accepted password for suresh.rao from 10.10.40.60 port 52011 ssh2
+2026-11-18T16:21:30+05:30 meter-gw01 sudo: suresh.rao : TTY=pts/3 ; PWD=/home/suresh.rao ; USER=root ; COMMAND=/usr/bin/systemctl status meterd
+2026-11-18T16:30:01+05:30 esg-web01 CRON[8206]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T16:30:01+05:30 meter-gw01 CRON[25522]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T16:30:02+05:30 esg-web01 CRON[18251]: pam_unix(cron:session): session closed for user root
+2026-11-18T16:30:02+05:30 meter-gw01 CRON[26852]: pam_unix(cron:session): session closed for user root
+2026-11-18T16:30:07+05:30 meter-gw01 sshd[33825]: Accepted publickey for meteradmin from 10.10.30.10 port 46514 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T16:30:07+05:30 meter-gw01 sshd[21061]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T16:30:32+05:30 meter-gw01 sshd[4841]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T16:40:01+05:30 esg-web01 CRON[9144]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T16:40:01+05:30 meter-gw01 CRON[5848]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T16:40:02+05:30 esg-web01 CRON[7135]: pam_unix(cron:session): session closed for user root
+2026-11-18T16:40:02+05:30 meter-gw01 CRON[29643]: pam_unix(cron:session): session closed for user root
+2026-11-18T16:45:09+05:30 meter-gw01 sshd[12189]: Accepted publickey for meteradmin from 10.10.30.10 port 43849 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T16:45:09+05:30 meter-gw01 sshd[25676]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T16:45:28+05:30 meter-gw01 sshd[29647]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T16:50:01+05:30 esg-web01 CRON[18221]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T16:50:01+05:30 meter-gw01 CRON[1915]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T16:50:02+05:30 esg-web01 CRON[4886]: pam_unix(cron:session): session closed for user root
+2026-11-18T16:50:02+05:30 meter-gw01 CRON[13842]: pam_unix(cron:session): session closed for user root
+2026-11-18T17:00:01+05:30 esg-web01 CRON[12996]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T17:00:01+05:30 meter-gw01 CRON[4616]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T17:00:02+05:30 esg-web01 CRON[3902]: pam_unix(cron:session): session closed for user root
+2026-11-18T17:00:02+05:30 meter-gw01 CRON[6908]: pam_unix(cron:session): session closed for user root
+2026-11-18T17:00:03+05:30 meter-gw01 sshd[9582]: Accepted publickey for meteradmin from 10.10.30.10 port 53131 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T17:00:03+05:30 meter-gw01 sshd[29656]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T17:00:17+05:30 meter-gw01 sshd[6689]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T17:10:01+05:30 esg-web01 CRON[11051]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T17:10:01+05:30 meter-gw01 CRON[5010]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T17:10:02+05:30 esg-web01 CRON[20342]: pam_unix(cron:session): session closed for user root
+2026-11-18T17:10:02+05:30 meter-gw01 CRON[1386]: pam_unix(cron:session): session closed for user root
+2026-11-18T17:15:03+05:30 meter-gw01 sshd[24902]: Accepted publickey for meteradmin from 10.10.30.10 port 42180 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T17:15:03+05:30 meter-gw01 sshd[1330]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T17:15:19+05:30 meter-gw01 sshd[9088]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T17:20:01+05:30 esg-web01 CRON[26869]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T17:20:01+05:30 meter-gw01 CRON[11415]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T17:20:02+05:30 esg-web01 CRON[28518]: pam_unix(cron:session): session closed for user root
+2026-11-18T17:20:02+05:30 meter-gw01 CRON[26565]: pam_unix(cron:session): session closed for user root
+2026-11-18T17:30:01+05:30 esg-web01 CRON[6511]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T17:30:01+05:30 meter-gw01 CRON[26889]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T17:30:02+05:30 esg-web01 CRON[22394]: pam_unix(cron:session): session closed for user root
+2026-11-18T17:30:02+05:30 meter-gw01 CRON[2982]: pam_unix(cron:session): session closed for user root
+2026-11-18T17:30:05+05:30 meter-gw01 sshd[16053]: Accepted publickey for meteradmin from 10.10.30.10 port 58043 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T17:30:05+05:30 meter-gw01 sshd[11075]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T17:30:30+05:30 meter-gw01 sshd[14335]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T17:40:01+05:30 esg-web01 CRON[25482]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T17:40:01+05:30 meter-gw01 CRON[26162]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T17:40:02+05:30 esg-web01 CRON[9368]: pam_unix(cron:session): session closed for user root
+2026-11-18T17:40:02+05:30 meter-gw01 CRON[14266]: pam_unix(cron:session): session closed for user root
+2026-11-18T17:45:03+05:30 meter-gw01 sshd[4166]: Accepted publickey for meteradmin from 10.10.30.10 port 41732 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T17:45:03+05:30 meter-gw01 sshd[14838]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T17:45:09+05:30 meter-gw01 sshd[29082]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T17:50:01+05:30 esg-web01 CRON[16445]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T17:50:01+05:30 meter-gw01 CRON[25324]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T17:50:02+05:30 esg-web01 CRON[7477]: pam_unix(cron:session): session closed for user root
+2026-11-18T17:50:02+05:30 meter-gw01 CRON[9972]: pam_unix(cron:session): session closed for user root
+2026-11-18T18:00:01+05:30 esg-web01 CRON[14712]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T18:00:01+05:30 meter-gw01 CRON[6312]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T18:00:02+05:30 esg-web01 CRON[10999]: pam_unix(cron:session): session closed for user root
+2026-11-18T18:00:02+05:30 meter-gw01 CRON[22861]: pam_unix(cron:session): session closed for user root
+2026-11-18T18:00:06+05:30 meter-gw01 sshd[31579]: Accepted publickey for meteradmin from 10.10.30.10 port 54014 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T18:00:06+05:30 meter-gw01 sshd[16867]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T18:00:25+05:30 meter-gw01 sshd[21146]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T18:10:01+05:30 esg-web01 CRON[28582]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T18:10:01+05:30 meter-gw01 CRON[27142]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T18:10:02+05:30 esg-web01 CRON[19851]: pam_unix(cron:session): session closed for user root
+2026-11-18T18:10:02+05:30 meter-gw01 CRON[6988]: pam_unix(cron:session): session closed for user root
+2026-11-18T18:15:07+05:30 meter-gw01 sshd[23079]: Accepted publickey for meteradmin from 10.10.30.10 port 58815 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T18:15:07+05:30 meter-gw01 sshd[20846]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T18:15:12+05:30 meter-gw01 sshd[19576]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T18:20:01+05:30 esg-web01 CRON[6001]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T18:20:01+05:30 meter-gw01 CRON[7230]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T18:20:02+05:30 esg-web01 CRON[21333]: pam_unix(cron:session): session closed for user root
+2026-11-18T18:20:02+05:30 meter-gw01 CRON[11319]: pam_unix(cron:session): session closed for user root
+2026-11-18T18:30:01+05:30 esg-web01 CRON[25563]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T18:30:01+05:30 meter-gw01 CRON[14015]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T18:30:02+05:30 esg-web01 CRON[5759]: pam_unix(cron:session): session closed for user root
+2026-11-18T18:30:02+05:30 meter-gw01 CRON[9586]: pam_unix(cron:session): session closed for user root
+2026-11-18T18:30:09+05:30 meter-gw01 sshd[36697]: Accepted publickey for meteradmin from 10.10.30.10 port 44459 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T18:30:09+05:30 meter-gw01 sshd[19557]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T18:30:21+05:30 meter-gw01 sshd[2201]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T18:40:01+05:30 esg-web01 CRON[17935]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T18:40:01+05:30 meter-gw01 CRON[15305]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T18:40:02+05:30 esg-web01 CRON[13289]: pam_unix(cron:session): session closed for user root
+2026-11-18T18:40:02+05:30 meter-gw01 CRON[6718]: pam_unix(cron:session): session closed for user root
+2026-11-18T18:45:03+05:30 meter-gw01 sshd[33751]: Accepted publickey for meteradmin from 10.10.30.10 port 56746 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T18:45:03+05:30 meter-gw01 sshd[4601]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T18:45:27+05:30 meter-gw01 sshd[11247]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T18:50:01+05:30 esg-web01 CRON[5012]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T18:50:01+05:30 meter-gw01 CRON[6688]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T18:50:02+05:30 esg-web01 CRON[7202]: pam_unix(cron:session): session closed for user root
+2026-11-18T18:50:02+05:30 meter-gw01 CRON[13078]: pam_unix(cron:session): session closed for user root
+2026-11-18T19:00:01+05:30 esg-web01 CRON[22964]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T19:00:01+05:30 meter-gw01 CRON[28347]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T19:00:02+05:30 esg-web01 CRON[24155]: pam_unix(cron:session): session closed for user root
+2026-11-18T19:00:02+05:30 meter-gw01 CRON[12450]: pam_unix(cron:session): session closed for user root
+2026-11-18T19:00:05+05:30 meter-gw01 sshd[26800]: Accepted publickey for meteradmin from 10.10.30.10 port 52873 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T19:00:05+05:30 meter-gw01 sshd[16085]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T19:00:25+05:30 meter-gw01 sshd[6780]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T19:10:01+05:30 esg-web01 CRON[14601]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T19:10:01+05:30 meter-gw01 CRON[8693]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T19:10:02+05:30 esg-web01 CRON[8084]: pam_unix(cron:session): session closed for user root
+2026-11-18T19:10:02+05:30 meter-gw01 CRON[21621]: pam_unix(cron:session): session closed for user root
+2026-11-18T19:15:07+05:30 meter-gw01 sshd[28807]: Accepted publickey for meteradmin from 10.10.30.10 port 49055 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T19:15:07+05:30 meter-gw01 sshd[13082]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T19:15:26+05:30 meter-gw01 sshd[16867]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T19:20:01+05:30 esg-web01 CRON[26039]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T19:20:01+05:30 meter-gw01 CRON[13249]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T19:20:02+05:30 esg-web01 CRON[26408]: pam_unix(cron:session): session closed for user root
+2026-11-18T19:20:02+05:30 meter-gw01 CRON[16564]: pam_unix(cron:session): session closed for user root
+2026-11-18T19:30:01+05:30 esg-web01 CRON[19978]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T19:30:01+05:30 meter-gw01 CRON[14675]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T19:30:02+05:30 esg-web01 CRON[26224]: pam_unix(cron:session): session closed for user root
+2026-11-18T19:30:02+05:30 meter-gw01 CRON[20236]: pam_unix(cron:session): session closed for user root
+2026-11-18T19:30:04+05:30 meter-gw01 sshd[39748]: Accepted publickey for meteradmin from 10.10.30.10 port 52719 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T19:30:04+05:30 meter-gw01 sshd[12442]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T19:30:21+05:30 meter-gw01 sshd[2090]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T19:40:01+05:30 esg-web01 CRON[10824]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T19:40:01+05:30 meter-gw01 CRON[13576]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T19:40:02+05:30 esg-web01 CRON[16899]: pam_unix(cron:session): session closed for user root
+2026-11-18T19:40:02+05:30 meter-gw01 CRON[1195]: pam_unix(cron:session): session closed for user root
+2026-11-18T19:45:08+05:30 meter-gw01 sshd[27972]: Accepted publickey for meteradmin from 10.10.30.10 port 56721 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T19:45:08+05:30 meter-gw01 sshd[23026]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T19:45:16+05:30 meter-gw01 sshd[17780]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T19:50:01+05:30 esg-web01 CRON[19786]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T19:50:01+05:30 meter-gw01 CRON[25285]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T19:50:02+05:30 esg-web01 CRON[13979]: pam_unix(cron:session): session closed for user root
+2026-11-18T19:50:02+05:30 meter-gw01 CRON[26398]: pam_unix(cron:session): session closed for user root
+2026-11-18T20:00:01+05:30 esg-web01 CRON[12337]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T20:00:01+05:30 meter-gw01 CRON[24407]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T20:00:02+05:30 esg-web01 CRON[4002]: pam_unix(cron:session): session closed for user root
+2026-11-18T20:00:02+05:30 meter-gw01 CRON[4312]: pam_unix(cron:session): session closed for user root
+2026-11-18T20:00:09+05:30 meter-gw01 sshd[28282]: Accepted publickey for meteradmin from 10.10.30.10 port 51163 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T20:00:09+05:30 meter-gw01 sshd[4881]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T20:00:22+05:30 meter-gw01 sshd[26429]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T20:10:01+05:30 esg-web01 CRON[21375]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T20:10:01+05:30 meter-gw01 CRON[28034]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T20:10:02+05:30 esg-web01 CRON[23552]: pam_unix(cron:session): session closed for user root
+2026-11-18T20:10:02+05:30 meter-gw01 CRON[19366]: pam_unix(cron:session): session closed for user root
+2026-11-18T20:15:06+05:30 meter-gw01 sshd[9707]: Accepted publickey for meteradmin from 10.10.30.10 port 41583 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T20:15:06+05:30 meter-gw01 sshd[21961]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T20:15:27+05:30 meter-gw01 sshd[3286]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T20:20:01+05:30 esg-web01 CRON[21315]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T20:20:01+05:30 meter-gw01 CRON[5610]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T20:20:02+05:30 esg-web01 CRON[18188]: pam_unix(cron:session): session closed for user root
+2026-11-18T20:20:02+05:30 meter-gw01 CRON[15678]: pam_unix(cron:session): session closed for user root
+2026-11-18T20:30:01+05:30 esg-web01 CRON[2046]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T20:30:01+05:30 meter-gw01 CRON[17549]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T20:30:02+05:30 esg-web01 CRON[12523]: pam_unix(cron:session): session closed for user root
+2026-11-18T20:30:02+05:30 meter-gw01 CRON[29319]: pam_unix(cron:session): session closed for user root
+2026-11-18T20:30:07+05:30 meter-gw01 sshd[7044]: Accepted publickey for meteradmin from 10.10.30.10 port 56554 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T20:30:07+05:30 meter-gw01 sshd[22446]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T20:30:25+05:30 meter-gw01 sshd[17531]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T20:40:01+05:30 esg-web01 CRON[26338]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T20:40:01+05:30 meter-gw01 CRON[15177]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T20:40:02+05:30 esg-web01 CRON[6627]: pam_unix(cron:session): session closed for user root
+2026-11-18T20:40:02+05:30 meter-gw01 CRON[12080]: pam_unix(cron:session): session closed for user root
+2026-11-18T20:45:03+05:30 meter-gw01 sshd[1671]: Accepted publickey for meteradmin from 10.10.30.10 port 56666 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T20:45:03+05:30 meter-gw01 sshd[4316]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T20:45:12+05:30 meter-gw01 sshd[21874]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T20:50:01+05:30 esg-web01 CRON[19309]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T20:50:01+05:30 meter-gw01 CRON[28187]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T20:50:02+05:30 esg-web01 CRON[19906]: pam_unix(cron:session): session closed for user root
+2026-11-18T20:50:02+05:30 meter-gw01 CRON[26138]: pam_unix(cron:session): session closed for user root
+2026-11-18T21:00:01+05:30 esg-web01 CRON[22943]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T21:00:01+05:30 meter-gw01 CRON[1468]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T21:00:02+05:30 esg-web01 CRON[3287]: pam_unix(cron:session): session closed for user root
+2026-11-18T21:00:02+05:30 meter-gw01 CRON[29472]: pam_unix(cron:session): session closed for user root
+2026-11-18T21:00:05+05:30 meter-gw01 sshd[1328]: Accepted publickey for meteradmin from 10.10.30.10 port 46014 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T21:00:05+05:30 meter-gw01 sshd[1565]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T21:00:10+05:30 meter-gw01 sshd[2955]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T21:10:01+05:30 esg-web01 CRON[13597]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T21:10:01+05:30 meter-gw01 CRON[18109]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T21:10:02+05:30 esg-web01 CRON[23710]: pam_unix(cron:session): session closed for user root
+2026-11-18T21:10:02+05:30 meter-gw01 CRON[12579]: pam_unix(cron:session): session closed for user root
+2026-11-18T21:15:04+05:30 meter-gw01 sshd[39037]: Accepted publickey for meteradmin from 10.10.30.10 port 47331 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T21:15:04+05:30 meter-gw01 sshd[27483]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T21:15:13+05:30 meter-gw01 sshd[19392]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T21:20:01+05:30 esg-web01 CRON[8186]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T21:20:01+05:30 meter-gw01 CRON[4349]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T21:20:02+05:30 esg-web01 CRON[25204]: pam_unix(cron:session): session closed for user root
+2026-11-18T21:20:02+05:30 meter-gw01 CRON[4461]: pam_unix(cron:session): session closed for user root
+2026-11-18T21:30:01+05:30 esg-web01 CRON[18871]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T21:30:01+05:30 meter-gw01 CRON[9654]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T21:30:02+05:30 esg-web01 CRON[3434]: pam_unix(cron:session): session closed for user root
+2026-11-18T21:30:02+05:30 meter-gw01 CRON[18005]: pam_unix(cron:session): session closed for user root
+2026-11-18T21:30:04+05:30 meter-gw01 sshd[15914]: Accepted publickey for meteradmin from 10.10.30.10 port 44378 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T21:30:04+05:30 meter-gw01 sshd[16700]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T21:30:23+05:30 meter-gw01 sshd[7126]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T21:40:01+05:30 esg-web01 CRON[24155]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T21:40:01+05:30 meter-gw01 CRON[19555]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T21:40:02+05:30 esg-web01 CRON[20268]: pam_unix(cron:session): session closed for user root
+2026-11-18T21:40:02+05:30 meter-gw01 CRON[20192]: pam_unix(cron:session): session closed for user root
+2026-11-18T21:45:09+05:30 meter-gw01 sshd[8177]: Accepted publickey for meteradmin from 10.10.30.10 port 44987 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T21:45:09+05:30 meter-gw01 sshd[4529]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T21:45:16+05:30 meter-gw01 sshd[3076]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T21:50:01+05:30 esg-web01 CRON[18233]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T21:50:01+05:30 meter-gw01 CRON[13588]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T21:50:02+05:30 esg-web01 CRON[12759]: pam_unix(cron:session): session closed for user root
+2026-11-18T21:50:02+05:30 meter-gw01 CRON[10973]: pam_unix(cron:session): session closed for user root
+2026-11-18T22:00:01+05:30 esg-web01 CRON[16021]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T22:00:01+05:30 meter-gw01 CRON[7548]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T22:00:02+05:30 esg-web01 CRON[10936]: pam_unix(cron:session): session closed for user root
+2026-11-18T22:00:02+05:30 meter-gw01 CRON[9672]: pam_unix(cron:session): session closed for user root
+2026-11-18T22:00:07+05:30 meter-gw01 sshd[10341]: Accepted publickey for meteradmin from 10.10.30.10 port 55470 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T22:00:07+05:30 meter-gw01 sshd[16183]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T22:00:13+05:30 meter-gw01 sshd[14602]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T22:10:01+05:30 esg-web01 CRON[15351]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T22:10:01+05:30 meter-gw01 CRON[9499]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T22:10:02+05:30 esg-web01 CRON[6228]: pam_unix(cron:session): session closed for user root
+2026-11-18T22:10:02+05:30 meter-gw01 CRON[13976]: pam_unix(cron:session): session closed for user root
+2026-11-18T22:15:09+05:30 meter-gw01 sshd[39332]: Accepted publickey for meteradmin from 10.10.30.10 port 53180 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T22:15:09+05:30 meter-gw01 sshd[1818]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T22:15:23+05:30 meter-gw01 sshd[14805]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T22:20:01+05:30 esg-web01 CRON[28842]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T22:20:01+05:30 meter-gw01 CRON[7541]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T22:20:02+05:30 esg-web01 CRON[16707]: pam_unix(cron:session): session closed for user root
+2026-11-18T22:20:02+05:30 meter-gw01 CRON[25561]: pam_unix(cron:session): session closed for user root
+2026-11-18T22:30:01+05:30 esg-web01 CRON[11731]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T22:30:01+05:30 meter-gw01 CRON[15347]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T22:30:02+05:30 esg-web01 CRON[8070]: pam_unix(cron:session): session closed for user root
+2026-11-18T22:30:02+05:30 meter-gw01 CRON[20919]: pam_unix(cron:session): session closed for user root
+2026-11-18T22:30:08+05:30 meter-gw01 sshd[17611]: Accepted publickey for meteradmin from 10.10.30.10 port 49943 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T22:30:08+05:30 meter-gw01 sshd[27321]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T22:30:13+05:30 meter-gw01 sshd[3225]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T22:40:01+05:30 esg-web01 CRON[14489]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T22:40:01+05:30 meter-gw01 CRON[9358]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T22:40:02+05:30 esg-web01 CRON[25772]: pam_unix(cron:session): session closed for user root
+2026-11-18T22:40:02+05:30 meter-gw01 CRON[8557]: pam_unix(cron:session): session closed for user root
+2026-11-18T22:45:04+05:30 meter-gw01 sshd[8180]: Accepted publickey for meteradmin from 10.10.30.10 port 42747 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T22:45:04+05:30 meter-gw01 sshd[27112]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T22:45:13+05:30 meter-gw01 sshd[5280]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T22:50:01+05:30 esg-web01 CRON[28250]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T22:50:01+05:30 meter-gw01 CRON[5681]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T22:50:02+05:30 esg-web01 CRON[16813]: pam_unix(cron:session): session closed for user root
+2026-11-18T22:50:02+05:30 meter-gw01 CRON[29693]: pam_unix(cron:session): session closed for user root
+2026-11-18T23:00:01+05:30 esg-web01 CRON[8091]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T23:00:01+05:30 meter-gw01 CRON[18918]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T23:00:02+05:30 esg-web01 CRON[13424]: pam_unix(cron:session): session closed for user root
+2026-11-18T23:00:02+05:30 meter-gw01 CRON[1395]: pam_unix(cron:session): session closed for user root
+2026-11-18T23:00:07+05:30 meter-gw01 sshd[29756]: Accepted publickey for meteradmin from 10.10.30.10 port 52472 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T23:00:07+05:30 meter-gw01 sshd[5710]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T23:00:29+05:30 meter-gw01 sshd[27479]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T23:10:01+05:30 esg-web01 CRON[15452]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T23:10:01+05:30 meter-gw01 CRON[2268]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T23:10:02+05:30 esg-web01 CRON[21628]: pam_unix(cron:session): session closed for user root
+2026-11-18T23:10:02+05:30 meter-gw01 CRON[3272]: pam_unix(cron:session): session closed for user root
+2026-11-18T23:15:09+05:30 meter-gw01 sshd[17859]: Accepted publickey for meteradmin from 10.10.30.10 port 43199 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T23:15:09+05:30 meter-gw01 sshd[3885]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T23:15:31+05:30 meter-gw01 sshd[21929]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T23:20:01+05:30 esg-web01 CRON[10587]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T23:20:01+05:30 meter-gw01 CRON[11554]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T23:20:02+05:30 esg-web01 CRON[12494]: pam_unix(cron:session): session closed for user root
+2026-11-18T23:20:02+05:30 meter-gw01 CRON[19433]: pam_unix(cron:session): session closed for user root
+2026-11-18T23:30:01+05:30 esg-web01 CRON[24927]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T23:30:01+05:30 meter-gw01 CRON[7862]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T23:30:02+05:30 esg-web01 CRON[10307]: pam_unix(cron:session): session closed for user root
+2026-11-18T23:30:02+05:30 meter-gw01 CRON[29775]: pam_unix(cron:session): session closed for user root
+2026-11-18T23:30:06+05:30 meter-gw01 sshd[8193]: Accepted publickey for meteradmin from 10.10.30.10 port 52721 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T23:30:06+05:30 meter-gw01 sshd[9834]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T23:30:16+05:30 meter-gw01 sshd[11349]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T23:40:01+05:30 esg-web01 CRON[20872]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T23:40:01+05:30 meter-gw01 CRON[1309]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T23:40:02+05:30 esg-web01 CRON[5986]: pam_unix(cron:session): session closed for user root
+2026-11-18T23:40:02+05:30 meter-gw01 CRON[27158]: pam_unix(cron:session): session closed for user root
+2026-11-18T23:45:08+05:30 meter-gw01 sshd[31496]: Accepted publickey for meteradmin from 10.10.30.10 port 54350 ssh2: ED25519 SHA256:mT3kq9headendKEY
+2026-11-18T23:45:08+05:30 meter-gw01 sshd[12246]: pam_unix(sshd:session): session opened for user meteradmin(uid=1002) by (uid=0)
+2026-11-18T23:45:28+05:30 meter-gw01 sshd[5158]: pam_unix(sshd:session): session closed for user meteradmin
+2026-11-18T23:50:01+05:30 esg-web01 CRON[24082]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T23:50:01+05:30 meter-gw01 CRON[13478]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+2026-11-18T23:50:02+05:30 esg-web01 CRON[7056]: pam_unix(cron:session): session closed for user root
+2026-11-18T23:50:02+05:30 meter-gw01 CRON[19711]: pam_unix(cron:session): session closed for user root

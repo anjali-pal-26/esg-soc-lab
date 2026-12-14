@@ -1,0 +1,15 @@
+user,known_countries,usual_src,role
+priya.shah,IN,office,sustainability
+ananya.iyer,IN,office,sustainability
+vikram.desai,IN,office,sustainability
+kavita.nair,IN,office,sustainability
+arjun.patil,IN,office,sustainability
+sneha.joshi,IN,office,sustainability
+rahul.mehta,IN,office,sustainability
+farhan.qureshi,IN,office,sustainability
+meera.pillai,IN,office,sustainability
+rohan.gupta,IN,office,sustainability
+amit.verma,IN,office;vpn,it-admin
+suresh.rao,IN,office,ot-engineer
+auditor.ext1,IN,external,external-auditor
+svc_esgbackup,INTERNAL,10.10.10.30,service

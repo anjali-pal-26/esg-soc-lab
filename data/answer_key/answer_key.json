@@ -1,0 +1,251 @@
+{
+  "case": "IR-2026-1118-01",
+  "company": "Sahyadri Components Pvt Ltd (fictional), Mumbai",
+  "timezone": "Asia/Kolkata (UTC+05:30)",
+  "attack_window": {
+    "start": "2026-11-18T10:00:00+05:30",
+    "end": "2026-11-18T11:40:00+05:30"
+  },
+  "attack_entities": {
+    "ips": [
+      "203.0.113.66",
+      "198.51.100.23",
+      "10.10.99.23",
+      "10.10.10.21"
+    ],
+    "users": [
+      "rahul.mehta",
+      "svc_backup2",
+      "Administrator",
+      "meteradmin"
+    ],
+    "hosts": [
+      "FS-ESG01.sahyadri.local",
+      "meter-gw01"
+    ]
+  },
+  "iocs": {
+    "attacker_ip": "203.0.113.66",
+    "c2_ip": "198.51.100.23",
+    "attacker_workstation": "DESKTOP-7Q3K1LM",
+    "vpn_assigned_ip": "10.10.99.23",
+    "dropped_file": "C:\\Users\\Public\\svchost32.exe",
+    "rogue_account": "svc_backup2",
+    "staged_archive": "/tmp/.m.tgz",
+    "user_agents": [
+      "Mozilla/5.0 (compatible; Nuclei - Open-source project (github.com/projectdiscovery/nuclei))",
+      "python-requests/2.31.0"
+    ]
+  },
+  "stages": [
+    {
+      "stage": "S1",
+      "name": "Reconnaissance - automated vulnerability scan of the ESG disclosure portal",
+      "start": "2026-11-18T10:02:11+05:30",
+      "end": "2026-11-18T10:06:29+05:30",
+      "tactic": "Reconnaissance",
+      "techniques": [
+        "T1595.002"
+      ],
+      "expected_rules": [
+        "ESG-R02"
+      ],
+      "log_sources": [
+        "web"
+      ],
+      "detail": "260 probe requests (Nuclei user agent) from 203.0.113.66; /swagger.json and /api/v1/docs exposed"
+    },
+    {
+      "stage": "S2",
+      "name": "Credential access - password guessing against the portal login, then login as rahul.mehta",
+      "start": "2026-11-18T10:21:05+05:30",
+      "end": "2026-11-18T10:29:41+05:30",
+      "tactic": "Credential Access / Initial Access",
+      "techniques": [
+        "T1110.001",
+        "T1078"
+      ],
+      "expected_rules": [
+        "ESG-R01",
+        "ESG-R06"
+      ],
+      "log_sources": [
+        "web"
+      ],
+      "detail": "142 failed POST /login for rahul.mehta, success at 10:29:41 from 203.0.113.66 (NL)"
+    },
+    {
+      "stage": "S3",
+      "name": "Collection - bulk download of ESG disclosure drafts through the portal",
+      "start": "2026-11-18T10:31:20+05:30",
+      "end": "2026-11-18T10:44:55+05:30",
+      "tactic": "Collection",
+      "techniques": [
+        "T1213"
+      ],
+      "expected_rules": [
+        "ESG-R03"
+      ],
+      "log_sources": [
+        "web"
+      ],
+      "detail": "37 draft documents + full report export, 209.0 MB, as rahul.mehta"
+    },
+    {
+      "stage": "S4",
+      "name": "Initial access - SSL-VPN login with the stolen rahul.mehta password from a new country",
+      "start": "2026-11-18T10:46:10+05:30",
+      "end": "2026-11-18T10:46:10+05:30",
+      "tactic": "Initial Access",
+      "techniques": [
+        "T1133",
+        "T1078"
+      ],
+      "expected_rules": [
+        "ESG-R06"
+      ],
+      "log_sources": [
+        "firewall"
+      ],
+      "detail": "VPN login from 203.0.113.66 (NL), assigned 10.10.99.23; user has never used VPN"
+    },
+    {
+      "stage": "S5",
+      "name": "Credential access + lateral movement - RDP password guessing on Administrator, then RDP as rahul.mehta to FS-ESG01",
+      "start": "2026-11-18T10:47:02+05:30",
+      "end": "2026-11-18T10:52:13+05:30",
+      "tactic": "Credential Access / Lateral Movement",
+      "techniques": [
+        "T1110.001",
+        "T1021.001"
+      ],
+      "expected_rules": [
+        "ESG-R04"
+      ],
+      "log_sources": [
+        "windows",
+        "firewall"
+      ],
+      "detail": "14 failed type-10 logons for Administrator from 10.10.99.23 (DESKTOP-7Q3K1LM), then rahul.mehta RDP success 10:52:13"
+    },
+    {
+      "stage": "S6",
+      "name": "Execution - hidden encoded PowerShell download cradle pulls attacker tooling",
+      "start": "2026-11-18T10:55:40+05:30",
+      "end": "2026-11-18T10:55:53+05:30",
+      "tactic": "Execution / Command and Control",
+      "techniques": [
+        "T1059.001",
+        "T1027",
+        "T1105"
+      ],
+      "expected_rules": [
+        "ESG-R07"
+      ],
+      "log_sources": [
+        "windows",
+        "firewall"
+      ],
+      "detail": "powershell -nop -w hidden -enc; DownloadString/DownloadFile from 198.51.100.23; svchost32.exe dropped"
+    },
+    {
+      "stage": "S7",
+      "name": "Persistence / privilege escalation - local account svc_backup2 created and added to Administrators",
+      "start": "2026-11-18T11:03:27+05:30",
+      "end": "2026-11-18T11:05:02+05:30",
+      "tactic": "Persistence / Privilege Escalation",
+      "techniques": [
+        "T1136.001",
+        "T1098",
+        "T1078.003"
+      ],
+      "expected_rules": [
+        "ESG-R08"
+      ],
+      "log_sources": [
+        "windows"
+      ],
+      "detail": "4720 + 4732 by rahul.mehta on FS-ESG01, then svc_backup2 RDP logon with admin privileges"
+    },
+    {
+      "stage": "S8",
+      "name": "Lateral movement - SSH password guessing from FS-ESG01 to meter-gw01, success as meteradmin",
+      "start": "2026-11-18T11:12:04+05:30",
+      "end": "2026-11-18T11:15:48+05:30",
+      "tactic": "Credential Access / Lateral Movement",
+      "techniques": [
+        "T1110.001",
+        "T1021.004"
+      ],
+      "expected_rules": [
+        "ESG-R05"
+      ],
+      "log_sources": [
+        "linux",
+        "firewall"
+      ],
+      "detail": "46 failed SSH logins from 10.10.10.21, success as meteradmin 11:15:48 (password auth; normally key auth from head-end)"
+    },
+    {
+      "stage": "S9",
+      "name": "Privilege escalation + collection - sudo as root to archive smart-meter data",
+      "start": "2026-11-18T11:17:10+05:30",
+      "end": "2026-11-18T11:19:02+05:30",
+      "tactic": "Privilege Escalation / Collection",
+      "techniques": [
+        "T1548.003",
+        "T1560.001",
+        "T1005"
+      ],
+      "expected_rules": [
+        "ESG-R09"
+      ],
+      "log_sources": [
+        "linux"
+      ],
+      "detail": "meteradmin (NOPASSWD sudo) runs tar of /var/lib/meterdata into /tmp/.m.tgz"
+    },
+    {
+      "stage": "S10",
+      "name": "Exfiltration - meter archive pulled to FS-ESG01 (scp) and uploaded to attacker server over HTTPS",
+      "start": "2026-11-18T11:22:14+05:30",
+      "end": "2026-11-18T11:27:40+05:30",
+      "tactic": "Exfiltration",
+      "techniques": [
+        "T1041"
+      ],
+      "expected_rules": [
+        "ESG-R11"
+      ],
+      "log_sources": [
+        "linux",
+        "firewall"
+      ],
+      "detail": "486 MB in from meter-gw01, then 480 MB out to 198.51.100.23:443 in 4 sessions"
+    },
+    {
+      "stage": "S11",
+      "name": "Defense evasion - Security event log cleared on FS-ESG01",
+      "start": "2026-11-18T11:31:09+05:30",
+      "end": "2026-11-18T11:31:09+05:30",
+      "tactic": "Defense Evasion",
+      "techniques": [
+        "T1070.001"
+      ],
+      "expected_rules": [
+        "ESG-R10"
+      ],
+      "log_sources": [
+        "windows",
+        "firewall"
+      ],
+      "detail": "EventID 1102 by svc_backup2 at 11:31:09; attacker VPN session ends 11:33:20. Logs were already forwarded to the SIEM, so evidence survives"
+    }
+  ],
+  "line_counts": {
+    "windows_security.json": 3019,
+    "linux_auth.log": 931,
+    "web_access.log": 7981,
+    "firewall.log": 10663
+  }
+}

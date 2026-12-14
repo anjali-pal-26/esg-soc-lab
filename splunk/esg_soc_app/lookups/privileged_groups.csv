@@ -1,0 +1,8 @@
+group,tier
+Administrators,0
+Domain Admins,0
+Enterprise Admins,0
+Schema Admins,0
+Backup Operators,1
+Remote Desktop Users,1
+ESG-FileAdmins,1

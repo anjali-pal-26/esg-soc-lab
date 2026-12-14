@@ -1,0 +1,4 @@
+# Share the app's macros, lookups and saved searches with every app (Search & Reporting too)
+[]
+access = read : [ * ], write : [ admin, power ]
+export = system

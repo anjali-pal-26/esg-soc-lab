@@ -1,0 +1,31 @@
+{
+  "ips": [
+    "10.10.10.21",
+    "10.10.99.23",
+    "198.51.100.23",
+    "203.0.113.66"
+  ],
+  "users": [
+    "Administrator",
+    "admin",
+    "meter-gw01",
+    "meteradmin",
+    "rahul.mehta",
+    "root",
+    "svc_backup2"
+  ],
+  "all": [
+    "10.10.10.21",
+    "10.10.99.23",
+    "198.51.100.23",
+    "203.0.113.66",
+    "Administrator",
+    "FS-ESG01.sahyadri.local",
+    "admin",
+    "meter-gw01",
+    "meteradmin",
+    "rahul.mehta",
+    "root",
+    "svc_backup2"
+  ]
+}

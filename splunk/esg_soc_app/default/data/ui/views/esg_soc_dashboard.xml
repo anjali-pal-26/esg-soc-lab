@@ -1,0 +1,160 @@
+<dashboard version="1.1" theme="light">
+  <label>ESG Sustainability SOC Dashboard</label>
+  <description>Sahyadri Components Pvt Ltd (fictional) - alerts from 12 detection rules over Windows, Linux, web and firewall logs. Set your Splunk time zone to Asia/Kolkata (Account settings - Preferences).</description>
+
+  <!-- One base search runs every detection once; all panels post-process it -->
+  <search id="alerts_base">
+    <query>| savedsearch "ESG - 00 All Detections (tuned)"
+| lookup alert_triage rule_id first_seen_ist OUTPUT verdict analyst_note
+| eval verdict=coalesce(verdict,"untriaged")</query>
+    <earliest>0</earliest>
+    <latest>now</latest>
+  </search>
+
+  <row>
+    <panel>
+      <title>Total alerts</title>
+      <single>
+        <search base="alerts_base"><query>stats count</query></search>
+        <option name="drilldown">none</option>
+        <option name="colorMode">none</option>
+      </single>
+    </panel>
+    <panel>
+      <title>Critical</title>
+      <single>
+        <search base="alerts_base"><query>where severity="critical" | stats count</query></search>
+        <option name="drilldown">none</option>
+        <option name="useColors">1</option>
+        <option name="rangeColors">["0x555555","0xdc3c3d"]</option>
+        <option name="rangeValues">[0]</option>
+      </single>
+    </panel>
+    <panel>
+      <title>High</title>
+      <single>
+        <search base="alerts_base"><query>where severity="high" | stats count</query></search>
+        <option name="drilldown">none</option>
+        <option name="useColors">1</option>
+        <option name="rangeColors">["0x555555","0xf18a59"]</option>
+        <option name="rangeValues">[0]</option>
+      </single>
+    </panel>
+    <panel>
+      <title>False-positive rate (triaged)</title>
+      <single>
+        <search base="alerts_base"><query>stats count(eval(verdict="FP")) AS fp count AS total | eval fp_rate=round(100*fp/total,1) | fields fp_rate</query></search>
+        <option name="drilldown">none</option>
+        <option name="unit">%</option>
+        <option name="useColors">1</option>
+        <option name="rangeColors">["0x0aac23","0xdc3c3d"]</option>
+        <option name="rangeValues">[20]</option>
+      </single>
+    </panel>
+    <panel>
+      <title>Unique alert sources (IP)</title>
+      <single>
+        <search base="alerts_base"><query>eval s=split(src,",") | mvexpand s | where isnotnull(s) AND s!="" | stats dc(s)</query></search>
+        <option name="drilldown">none</option>
+      </single>
+    </panel>
+  </row>
+
+  <row>
+    <panel>
+      <title>Alerts by severity</title>
+      <chart>
+        <search base="alerts_base"><query>stats count BY severity | eval order=case(severity="critical",1,severity="high",2,severity="medium",3,true(),4) | sort order | fields - order</query></search>
+        <option name="charting.chart">bar</option>
+        <option name="charting.legend.placement">none</option>
+        <option name="charting.fieldColors">{"count":0x257de0}</option>
+        <option name="charting.chart.showDataLabels">all</option>
+      </chart>
+    </panel>
+    <panel>
+      <title>Alerts by detection rule</title>
+      <chart>
+        <search base="alerts_base"><query>eval rule=rule_id." ".rule_name | stats count BY rule | sort - count</query></search>
+        <option name="charting.chart">bar</option>
+        <option name="charting.legend.placement">none</option>
+        <option name="charting.fieldColors">{"count":0x257de0}</option>
+        <option name="charting.chart.showDataLabels">all</option>
+      </chart>
+    </panel>
+  </row>
+
+  <row>
+    <panel>
+      <title>Top alert sources (IP)</title>
+      <table>
+        <search base="alerts_base"><query>eval s=split(src,",") | mvexpand s | where isnotnull(s) AND s!="" | stats count AS alerts values(rule_id) AS rules values(severity) AS severities BY s | rename s AS source_ip | sort - alerts | head 10</query></search>
+        <option name="drilldown">none</option>
+      </table>
+    </panel>
+    <panel>
+      <title>Top users in alerts</title>
+      <table>
+        <search base="alerts_base"><query>eval u=split(user,",") | mvexpand u | where isnotnull(u) AND u!="" | stats count AS alerts values(rule_id) AS rules BY u | rename u AS user | sort - alerts | head 10</query></search>
+        <option name="drilldown">none</option>
+      </table>
+    </panel>
+    <panel>
+      <title>MITRE ATT&amp;CK coverage</title>
+      <table>
+        <search base="alerts_base"><query>stats count AS alerts values(rule_id) AS rules BY mitre_tactic mitre_technique | sort mitre_tactic</query></search>
+        <option name="drilldown">none</option>
+      </table>
+    </panel>
+  </row>
+
+  <row>
+    <panel>
+      <title>Alerts over time by severity (10-minute buckets)</title>
+      <chart>
+        <search base="alerts_base"><query>timechart span=10m count BY severity</query></search>
+        <option name="charting.chart">column</option>
+        <option name="charting.chart.stackMode">stacked</option>
+        <option name="charting.fieldColors">{"critical":0xdc3c3d,"high":0xf18a59,"medium":0xfbb315}</option>
+        <option name="charting.legend.placement">top</option>
+      </chart>
+    </panel>
+  </row>
+
+  <row>
+    <panel>
+      <title>Log volume by source (30-minute buckets)</title>
+      <chart>
+        <search><query>index=esg | timechart span=30m count BY sourcetype</query><earliest>0</earliest><latest>now</latest></search>
+        <option name="charting.chart">line</option>
+        <option name="charting.legend.placement">top</option>
+        <option name="charting.fieldColors">{"esg:firewall":0x257de0,"esg:web":0xf47230,"esg:winsec":0x00b894,"esg:linux_auth":0x6a4ce2}</option>
+      </chart>
+    </panel>
+    <panel>
+      <title>Authentication failures by source (5-minute buckets)</title>
+      <chart>
+        <search><query>index=esg ((sourcetype="esg:web" uri_path="/login" status=401) OR (sourcetype="esg:winsec" EventCode=4625) OR (sourcetype="esg:linux_auth" "Failed password")) | timechart span=5m count BY sourcetype</query><earliest>0</earliest><latest>now</latest></search>
+        <option name="charting.chart">column</option>
+        <option name="charting.legend.placement">top</option>
+        <option name="charting.fieldColors">{"esg:web":0xf47230,"esg:winsec":0x00b894,"esg:linux_auth":0x6a4ce2}</option>
+      </chart>
+    </panel>
+  </row>
+
+  <row>
+    <panel>
+      <title>Alert queue</title>
+      <table>
+        <search base="alerts_base"><query>eval sev_order=case(severity="critical",1,severity="high",2,severity="medium",3,true(),4) | sort sev_order _time | table first_seen_ist severity rule_id rule_name mitre_technique src user dest event_count verdict description</query></search>
+        <option name="count">20</option>
+        <option name="drilldown">none</option>
+        <format type="color" field="severity">
+          <colorPalette type="map">{"critical":#DC3C3D,"high":#F18A59,"medium":#FBB315}</colorPalette>
+        </format>
+        <format type="color" field="verdict">
+          <colorPalette type="map">{"TP":#0AAC23,"FP":#DC3C3D}</colorPalette>
+        </format>
+      </table>
+    </panel>
+  </row>
+</dashboard>

@@ -1,0 +1,121 @@
+{
+  "naive": {
+    "mode": "naive",
+    "alerts": 35,
+    "true_positives": 13,
+    "false_positives": 22,
+    "fp_rate": 62.9,
+    "stages_total": 11,
+    "stages_detected": 11,
+    "per_rule": {
+      "ESG-R07": {
+        "TP": 1,
+        "FP": 6
+      },
+      "ESG-R03": {
+        "TP": 1,
+        "FP": 2
+      },
+      "ESG-R11": {
+        "TP": 1,
+        "FP": 2
+      },
+      "ESG-R02": {
+        "TP": 1,
+        "FP": 1
+      },
+      "ESG-R06": {
+        "TP": 2,
+        "FP": 5
+      },
+      "ESG-R04": {
+        "TP": 1,
+        "FP": 1
+      },
+      "ESG-R05": {
+        "TP": 1,
+        "FP": 1
+      },
+      "ESG-R09": {
+        "TP": 1,
+        "FP": 2
+      },
+      "ESG-R01": {
+        "TP": 1,
+        "FP": 1
+      },
+      "ESG-R12": {
+        "TP": 1,
+        "FP": 0
+      },
+      "ESG-R08": {
+        "TP": 1,
+        "FP": 1
+      },
+      "ESG-R10": {
+        "TP": 1,
+        "FP": 0
+      }
+    }
+  },
+  "tuned": {
+    "mode": "tuned",
+    "alerts": 14,
+    "true_positives": 13,
+    "false_positives": 1,
+    "fp_rate": 7.1,
+    "stages_total": 11,
+    "stages_detected": 11,
+    "per_rule": {
+      "ESG-R02": {
+        "TP": 1,
+        "FP": 0
+      },
+      "ESG-R01": {
+        "TP": 1,
+        "FP": 0
+      },
+      "ESG-R12": {
+        "TP": 1,
+        "FP": 0
+      },
+      "ESG-R06": {
+        "TP": 2,
+        "FP": 1
+      },
+      "ESG-R03": {
+        "TP": 1,
+        "FP": 0
+      },
+      "ESG-R04": {
+        "TP": 1,
+        "FP": 0
+      },
+      "ESG-R07": {
+        "TP": 1,
+        "FP": 0
+      },
+      "ESG-R08": {
+        "TP": 1,
+        "FP": 0
+      },
+      "ESG-R05": {
+        "TP": 1,
+        "FP": 0
+      },
+      "ESG-R09": {
+        "TP": 1,
+        "FP": 0
+      },
+      "ESG-R11": {
+        "TP": 1,
+        "FP": 0
+      },
+      "ESG-R10": {
+        "TP": 1,
+        "FP": 0
+      }
+    },
+    "timeline_minute_accurate": "11 / 11 stages"
+  }
+}

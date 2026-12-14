@@ -1,0 +1,90 @@
+[
+  {
+    "stage": "S1",
+    "truth_start": "10:02",
+    "rebuilt_start": "10:02",
+    "truth_end": "10:06",
+    "rebuilt_end": "10:06",
+    "minute_accurate": true
+  },
+  {
+    "stage": "S2",
+    "truth_start": "10:21",
+    "rebuilt_start": "10:21",
+    "truth_end": "10:29",
+    "rebuilt_end": "10:29",
+    "minute_accurate": true
+  },
+  {
+    "stage": "S3",
+    "truth_start": "10:31",
+    "rebuilt_start": "10:31",
+    "truth_end": "10:44",
+    "rebuilt_end": "10:44",
+    "minute_accurate": true
+  },
+  {
+    "stage": "S4",
+    "truth_start": "10:46",
+    "rebuilt_start": "10:46",
+    "truth_end": "10:46",
+    "rebuilt_end": "10:46",
+    "minute_accurate": true
+  },
+  {
+    "stage": "S5",
+    "truth_start": "10:47",
+    "rebuilt_start": "10:47",
+    "truth_end": "10:52",
+    "rebuilt_end": "10:52",
+    "minute_accurate": true
+  },
+  {
+    "stage": "S6",
+    "truth_start": "10:55",
+    "rebuilt_start": "10:55",
+    "truth_end": "10:55",
+    "rebuilt_end": "10:55",
+    "minute_accurate": true
+  },
+  {
+    "stage": "S7",
+    "truth_start": "11:03",
+    "rebuilt_start": "11:03",
+    "truth_end": "11:05",
+    "rebuilt_end": "11:05",
+    "minute_accurate": true
+  },
+  {
+    "stage": "S8",
+    "truth_start": "11:12",
+    "rebuilt_start": "11:12",
+    "truth_end": "11:15",
+    "rebuilt_end": "11:15",
+    "minute_accurate": true
+  },
+  {
+    "stage": "S9",
+    "truth_start": "11:17",
+    "rebuilt_start": "11:17",
+    "truth_end": "11:19",
+    "rebuilt_end": "11:19",
+    "minute_accurate": true
+  },
+  {
+    "stage": "S10",
+    "truth_start": "11:22",
+    "rebuilt_start": "11:22",
+    "truth_end": "11:27",
+    "rebuilt_end": "11:27",
+    "minute_accurate": true
+  },
+  {
+    "stage": "S11",
+    "truth_start": "11:31",
+    "rebuilt_start": "11:31",
+    "truth_end": "11:31",
+    "rebuilt_end": "11:31",
+    "minute_accurate": true
+  }
+]

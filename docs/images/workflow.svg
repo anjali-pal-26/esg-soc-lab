@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 250" width="1500" height="250" font-family="Segoe UI, Roboto, Arial, sans-serif"><rect width="1500" height="250" fill="#fff"/>
+<text x="20" y="32" font-size="20" font-weight="700" fill="#191919">Project workflow - from raw logs to response</text>
+<path d="M20,60 L190,60 L206,120 L190,180 L20,180 L36,120 Z" fill="#257de0" opacity="0.12" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="60" cy="88" r="14" fill="#257de0"/><text x="60" y="93" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="82" y="93" font-size="15" font-weight="700" fill="#191919">Generate data</text>
+<text x="50" y="122" font-size="12" fill="#444">4 log sources</text>
+<text x="50" y="139" font-size="12" fill="#444">22,594 events</text>
+<text x="50" y="156" font-size="12" fill="#444">hidden attack</text>
+<path d="M207,60 L377,60 L393,120 L377,180 L207,180 L223,120 Z" fill="#257de0" opacity="0.12" stroke="#257de0" stroke-width="1.5"/>
+<circle cx="247" cy="88" r="14" fill="#257de0"/><text x="247" y="93" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="269" y="93" font-size="15" font-weight="700" fill="#191919">Ingest</text>
+<text x="237" y="122" font-size="12" fill="#444">Splunk app</text>
+<text x="237" y="139" font-size="12" fill="#444">index esg</text>
+<text x="237" y="156" font-size="12" fill="#444">props / lookups</text>
+<path d="M394,60 L564,60 L580,120 L564,180 L394,180 L410,120 Z" fill="#1F6F43" opacity="0.12" stroke="#1F6F43" stroke-width="1.5"/>
+<circle cx="434" cy="88" r="14" fill="#1F6F43"/><text x="434" y="93" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="456" y="93" font-size="15" font-weight="700" fill="#191919">Detect</text>
+<text x="424" y="122" font-size="12" fill="#444">12 rules</text>
+<text x="424" y="139" font-size="12" fill="#444">macros +</text>
+<text x="424" y="156" font-size="12" fill="#444">saved searches</text>
+<path d="M581,60 L751,60 L767,120 L751,180 L581,180 L597,120 Z" fill="#1F6F43" opacity="0.12" stroke="#1F6F43" stroke-width="1.5"/>
+<circle cx="621" cy="88" r="14" fill="#1F6F43"/><text x="621" y="93" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="643" y="93" font-size="15" font-weight="700" fill="#191919">Tune</text>
+<text x="611" y="122" font-size="12" fill="#444">allow-lists</text>
+<text x="611" y="139" font-size="12" fill="#444">baselines</text>
+<text x="611" y="156" font-size="12" fill="#444">FP 62.9% → 7.1%</text>
+<path d="M768,60 L938,60 L954,120 L938,180 L768,180 L784,120 Z" fill="#1F6F43" opacity="0.12" stroke="#1F6F43" stroke-width="1.5"/>
+<circle cx="808" cy="88" r="14" fill="#1F6F43"/><text x="808" y="93" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="830" y="93" font-size="15" font-weight="700" fill="#191919">Monitor</text>
+<text x="798" y="122" font-size="12" fill="#444">SOC dashboard</text>
+<text x="798" y="139" font-size="12" fill="#444">severity, sources</text>
+<text x="798" y="156" font-size="12" fill="#444">alert queue</text>
+<path d="M955,60 L1125,60 L1141,120 L1125,180 L955,180 L971,120 Z" fill="#dc3c3d" opacity="0.12" stroke="#dc3c3d" stroke-width="1.5"/>
+<circle cx="995" cy="88" r="14" fill="#dc3c3d"/><text x="995" y="93" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="1017" y="93" font-size="15" font-weight="700" fill="#191919">Investigate</text>
+<text x="985" y="122" font-size="12" fill="#444">IOC pivots</text>
+<text x="985" y="139" font-size="12" fill="#444">timeline to the</text>
+<text x="985" y="156" font-size="12" fill="#444">minute + ATT&amp;CK</text>
+<path d="M1142,60 L1312,60 L1328,120 L1312,180 L1142,180 L1158,120 Z" fill="#e08a2e" opacity="0.12" stroke="#e08a2e" stroke-width="1.5"/>
+<circle cx="1182" cy="88" r="14" fill="#e08a2e"/><text x="1182" y="93" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="1204" y="93" font-size="15" font-weight="700" fill="#191919">Respond</text>
+<text x="1172" y="122" font-size="12" fill="#444">IR report</text>
+<text x="1172" y="139" font-size="12" fill="#444">playbook PB-01</text>
+<text x="1172" y="156" font-size="12" fill="#444">auto_respond.py</text>
+<path d="M1329,60 L1499,60 L1515,120 L1499,180 L1329,180 L1345,120 Z" fill="#6a4ce2" opacity="0.12" stroke="#6a4ce2" stroke-width="1.5"/>
+<circle cx="1369" cy="88" r="14" fill="#6a4ce2"/><text x="1369" y="93" font-size="14" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<text x="1391" y="93" font-size="15" font-weight="700" fill="#191919">Improve</text>
+<text x="1359" y="122" font-size="12" fill="#444">evasion analysis</text>
+<text x="1359" y="139" font-size="12" fill="#444">lessons learned</text>
+<text x="1359" y="156" font-size="12" fill="#444">new detections</text>
+<text x="20" y="225" font-size="12" fill="#666">Phases 1-3 build the SOC, 4-5 make it usable (noise under 20%), 6-7 handle the incident, 8 feeds lessons back into detection.</text></svg>
